@@ -1,0 +1,15 @@
+# Cloudflare Pages redirects (GitHub Pages ignores this file).
+# Legal notice and privacy policy live in ONE section on the home page (#impressum);
+# the usual paths people type lead there instead of the 404 page.
+/impressum        /#impressum     301
+/impressum/       /#impressum     301
+/datenschutz      /#impressum     301
+/datenschutz/     /#impressum     301
+/en/impressum     /en/#impressum  301
+/en/impressum/    /en/#impressum  301
+/en/datenschutz   /en/#impressum  301
+/en/datenschutz/  /en/#impressum  301
+/ar/impressum     /ar/#impressum  301
+/ar/impressum/    /ar/#impressum  301
+/ar/datenschutz   /ar/#impressum  301
+/ar/datenschutz/  /ar/#impressum  301
