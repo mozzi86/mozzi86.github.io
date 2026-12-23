@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c1117">
 <title>Planungspakete zum Festpreis fürs Einfamilienhaus — BIT-ATELIER</title>
 <!-- Standalone German page for private clients (own design, not generated).
      Listed in tools/seiten.mjs (EIGENE_SEITEN) for the sitemap. Module prices: array M below. -->
@@ -17,53 +18,88 @@
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/favicon-180.png">
 <style>
-@font-face{font-family:Inter;src:url(/assets/fonts/inter-variable-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
-/* BIT-Atelier tokens: Inter, black/white/greys, "abbruch" yellow and "neubau" red from the plan colours */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#000,#fff);--soft:light-dark(#555,#b8b8b8);--line:light-dark(#d9d9d9,#3a3a3c);--fill:light-dark(#f5f5f5,#1c1c1e);--yel:#f2c230;--red:light-dark(#c93a32,#f0766e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(/assets/fonts/spacegrotesk-700-normal-latin.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:400;font-display:swap;src:url(/assets/fonts/montserrat-400-normal-latin.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-600-normal-latin.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:700;font-display:swap;src:url(/assets/fonts/montserrat-700-normal-latin.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;font-display:swap;src:url(/assets/fonts/ibmplexmono-400-normal-latin.woff2) format("woff2")}
+/* Same tokens as index.html: dark ground, turquoise accent */
+:root{color-scheme:dark;--bg:#0c1117;--raise:#111a22;--deep:#070b0f;--ink:#f2f6f8;--soft:#a3b1be;--line:rgba(242,246,248,.18);--fill:#070b0f;--acc:#2dd4bf;--on:#04231f;--display:"Space Grotesk",Montserrat,system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1200px;margin:auto}
-h1,h2{font-weight:700;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(33px,4.4vw,52px)}h2{font-size:clamp(26px,3.2vw,38px)}h3{font-size:17px;margin:0 0 4px}
+h1,h2,h3{font-family:var(--display)}h1,h2{font-weight:700;letter-spacing:-.035em;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(28px,3.4vw,42px)}h2{font-size:clamp(25px,3.2vw,38px);hyphens:auto;overflow-wrap:anywhere}h3{font-size:17px;margin:0 0 4px}
 p{margin:0;max-width:66ch}a{color:inherit}.n{white-space:nowrap;font-variant-numeric:tabular-nums}.soft{color:var(--soft)}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
-:focus-visible{outline:3px solid #2f6fb3;outline-offset:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
-.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:1px solid var(--acc);background:var(--acc);color:var(--on);font:13px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;text-align:center;text-decoration:none}
+.btn.o{background:none;color:var(--ink);border-color:var(--line)}.btn.o:hover{color:var(--acc);border-color:var(--acc)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo-mark" viewBox="0 0 104 72">
+    <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M20 64 H74"></path>
+      <path d="M54 64 V18 L68 9 V64"></path>
+      <path d="M38 64 V34 H54"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.4">
+      <rect x="41" y="40" width="3.4" height="3.4"></rect>
+      <rect x="47.2" y="40" width="3.4" height="3.4"></rect>
+      <rect x="41" y="48" width="3.4" height="3.4"></rect>
+      <rect x="47.2" y="48" width="3.4" height="3.4"></rect>
+      <rect x="41" y="56" width="3.4" height="3.4"></rect>
+      <rect x="47.2" y="56" width="3.4" height="3.4"></rect>
+    </g>
+    <g fill="currentColor">
+      <rect x="30" y="29" width="4" height="4"></rect>
+      <rect x="29" y="39" width="4" height="4"></rect>
+      <rect x="31" y="49" width="3.6" height="3.6"></rect>
+      <rect x="29.4" y="58" width="3.2" height="3.2"></rect>
+      <rect x="23" y="33" width="3.4" height="3.4"></rect>
+      <rect x="24" y="45" width="3.2" height="3.2"></rect>
+      <rect x="21" y="54" width="3" height="3"></rect>
+      <rect x="15" y="37" width="2.8" height="2.8"></rect>
+      <rect x="17" y="48" width="2.6" height="2.6"></rect>
+      <rect x="14" y="29" width="2.4" height="2.4"></rect>
+      <rect x="9" y="44" width="2.2" height="2.2"></rect>
+      <rect x="8" y="53" width="2" height="2"></rect>
+      <rect x="7" y="35" width="1.8" height="1.8"></rect>
+    </g>
+  </symbol></svg>
 <style>
-.hero{background:var(--yel);color:#000;padding-top:0}
-nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px 0 22px;font-size:15px}nav a{text-decoration:none;font-weight:500;padding:8px 0}nav b{margin-right:auto;display:flex;align-items:center;gap:10px;font-size:17px}nav i{font:700 14px/1 Inter,sans-serif;border:3px solid #000;border-radius:7px;padding:9px 6px}
+.hero{background:var(--deep);padding-top:0}
+nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px 0 22px;font-size:15px}nav a{text-decoration:none;font-weight:600;padding:8px 0}nav b{margin-right:auto;display:flex;align-items:center;gap:10px;font-size:17px}nav svg{width:58px;height:40px}nav a:hover{color:var(--acc)}
 .cfg{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:stretch}
+.wm{max-width:none;margin:0 0 clamp(18px,2.4vw,34px) -.05em;font:700 clamp(46px,18vw,170px)/.9 var(--display);letter-spacing:-.055em;white-space:nowrap}.wm span{color:var(--acc)}
 .left{display:flex;flex-direction:column}.left p{font-size:18px;margin-top:14px;max-width:44ch}
 #haus{width:100%;height:auto;margin-block:auto;display:block;padding-top:18px}#haus *{transition:fill .3s}
-#haus .p>*{stroke:#000;stroke-width:1.6;stroke-linejoin:round}#haus .p:not(.on)>*{fill:none!important;stroke-dasharray:5 5;stroke-opacity:.5}
+#haus .p>*{stroke:#0c1117;stroke-width:1.6;stroke-linejoin:round}#haus .p:not(.on)>*{fill:none!important;stroke:#a3b1be;stroke-dasharray:5 5;stroke-opacity:.6}
 .left small{font-size:14px;margin-top:8px}
-.panel{background:var(--bg);color:var(--ink);border-radius:16px;padding:clamp(16px,2vw,26px)}
-.pre{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pre button{text-align:left;border:1px solid var(--line);border-radius:12px;background:none;padding:10px 12px;line-height:1.3}.pre b,.pre span{display:block}.pre span{font-size:14px;color:var(--soft)}
-.pre [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.pre [aria-pressed=true] span{color:inherit}
+.panel{background:var(--raise);border:1px solid var(--line);padding:clamp(16px,2vw,26px)}
+.pre{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pre button{text-align:left;border:1px solid var(--line);background:none;padding:10px 12px;line-height:1.3}.pre b,.pre span{display:block}.pre span{font-size:14px;color:var(--soft)}
+.pre [aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}.pre [aria-pressed=true] span{color:inherit}
 .mod{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:0 12px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;line-height:1.35;align-items:start}
-.mod input{width:22px;height:22px;margin:0;accent-color:var(--red)}.mod small{display:block;font-size:14px;color:var(--soft)}.mod .n{font-weight:500}
-#mods{margin-top:10px}.std{cursor:default;align-items:center}.step{display:flex;align-items:center;gap:4px}.step button{width:44px;border:1px solid var(--line);border-radius:10px;background:none;font-size:20px}.step output{min-width:3.2em;text-align:center;font-weight:700}
-.sum{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:16px}.sum strong{display:block;font-size:clamp(32px,3.6vw,42px);line-height:1.1;letter-spacing:-.03em;color:var(--red)}.sum small{font-size:14px;color:var(--soft);display:block}
+.mod input{width:22px;height:22px;margin:0;accent-color:var(--acc)}.mod small{display:block;font-size:14px;color:var(--soft)}.mod .n{font-weight:600}
+#mods{margin-top:10px}.std{cursor:default;align-items:center}.step{display:flex;align-items:center;gap:4px}.step button{width:44px;border:1px solid var(--line);background:none;font-size:20px}.step output{min-width:3.2em;text-align:center;font-weight:700}
+.sum{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:16px}.sum strong{display:block;font-size:clamp(32px,3.6vw,42px);line-height:1.1;letter-spacing:-.03em;color:var(--acc)}.sum small{font-size:14px;color:var(--soft);display:block}
 @media(max-width:860px){.cfg{grid-template-columns:minmax(0,1fr)}nav .h{display:none}}
 </style>
 <header class="band hero"><div class="wrap">
-<nav><b><a href="/" style="display:flex;align-items:center;gap:10px;font-weight:700"><i>BIT</i>BIT-Atelier</a></b><a class="h" href="#vergleich">Vergleich</a><a class="h" href="#ablauf">Ablauf</a><a class="h" id="nref" href="#projekte" hidden>Projekte</a><a class="h" href="#fragen">Gut zu wissen</a><a href="#anfrage">Anfrage</a></nav>
+<nav><b><a href="/" aria-label="BIT-ATELIER, zur Startseite" style="display:flex;align-items:center;gap:10px;font-weight:700"><svg aria-hidden="true"><use href="#logo-mark"></use></svg></a></b><a class="h" href="#vergleich">HOAI</a><a class="h" href="#ablauf">Ablauf</a><a class="h" id="nref" href="#projekte" hidden>Projekte</a><a class="h" href="#fragen">Gut zu wissen</a><a href="#anfrage">Anfrage</a></nav>
+<p class="wm">BIT<span>·</span>ATELIER</p>
 <div class="cfg">
 <div class="left">
 <h1>Ihr Architekt zum kleinen Festpreis</h1>
 <p>Wählen Sie, was Sie brauchen. Den Preis sehen Sie sofort, die Anfrage ist kostenlos und unverbindlich.</p>
 <svg id="haus" viewBox="0 0 640 372" role="img" aria-label="Zeichnung eines Einfamilienhauses, die mit jedem gewählten Modul vollständiger wird">
-<g class="p" data-m="M8"><circle cx="556" cy="62" r="34" fill="#fff"/><path d="M566 330v-62h10v62z" fill="#8a857c"/><circle cx="571" cy="232" r="46" fill="#afbfaa"/><path d="M20 330v-40h7v40z" fill="#8a857c"/><circle cx="23.500" cy="268" r="30" fill="#afbfaa"/></g>
+<g class="p" data-m="M8"><circle cx="556" cy="62" r="34" fill="#fff"/><path d="M566 330v-62h10v62z" fill="#7d8b9c"/><circle cx="571" cy="232" r="46" fill="#5f8f80"/><path d="M20 330v-40h7v40z" fill="#7d8b9c"/><circle cx="23.500" cy="268" r="30" fill="#5f8f80"/></g>
 <g class="p" data-m="M6"><path d="M44 28h58l14 14v74H44z" fill="#fff"/><path d="M102 28v14h14M56 56h46M56 70h46M56 84h46M56 98h28" fill="none"/></g>
-<g class="p" data-m="M7"><path d="M146 58h20v58h-20z" fill="#fff"/><path d="M172 38h20v78h-20z" fill="#fff"/><path d="M198 76h20v40h-20z" fill="#d6453d"/></g>
-<g class="p" data-m="M1"><path d="M0 330h640v42H0z" fill="#c9d3c4"/><path d="M340 330h48l14 42h-76z" fill="#d9d9d9"/><path d="M210 168h226v162H210z" fill="#fff"/><path d="M436 168l66-22v162l-66 22z" fill="#e6e6e6"/></g>
-<g class="p" data-m="M3"><path d="M74 236h126v12H74z" fill="#d6453d"/><path d="M80 248h7v82h-7zM186 248h7v82h-7z" fill="#fff"/><path d="M98 322c0-14 4-20 14-22l10-18h32l12 18c10 2 12 8 12 22z" fill="#c5d1db"/><circle cx="116" cy="322" r="9" fill="#333"/><circle cx="160" cy="322" r="9" fill="#333"/></g>
-<g class="p" data-m="M2"><path d="M198 154h250v16H198z" fill="#fff"/><path d="M198 154l66-22h250l-66 22zM448 154l66-22v16l-66 22z" fill="#d6d6d6"/><path d="M228 188h50v42h-50zM298 188h50v42h-50zM368 188h50v42h-50zM228 262h92v68h-92zM454 190l30-10v40l-30 10zM454 262l30-10v44l-30 10z" fill="#c5d1db"/><path d="M344 262h38v68h-38z" fill="#d6453d"/><path d="M274 262v68M253 188v42M323 188v42M393 188v42M210 246h226l66-22M210 350h226M210 344v12M436 344v12M344 344v12" fill="none"/></g>
+<g class="p" data-m="M7"><path d="M146 58h20v58h-20z" fill="#fff"/><path d="M172 38h20v78h-20z" fill="#fff"/><path d="M198 76h20v40h-20z" fill="#2dd4bf"/></g>
+<g class="p" data-m="M1"><path d="M0 330h640v42H0z" fill="#8fa39a"/><path d="M340 330h48l14 42h-76z" fill="#d9d9d9"/><path d="M210 168h226v162H210z" fill="#fff"/><path d="M436 168l66-22v162l-66 22z" fill="#e6e6e6"/></g>
+<g class="p" data-m="M3"><path d="M74 236h126v12H74z" fill="#2dd4bf"/><path d="M80 248h7v82h-7zM186 248h7v82h-7z" fill="#fff"/><path d="M98 322c0-14 4-20 14-22l10-18h32l12 18c10 2 12 8 12 22z" fill="#c5d1db"/><circle cx="116" cy="322" r="9" fill="#333"/><circle cx="160" cy="322" r="9" fill="#333"/></g>
+<g class="p" data-m="M2"><path d="M198 154h250v16H198z" fill="#fff"/><path d="M198 154l66-22h250l-66 22zM448 154l66-22v16l-66 22z" fill="#d6d6d6"/><path d="M228 188h50v42h-50zM298 188h50v42h-50zM368 188h50v42h-50zM228 262h92v68h-92zM454 190l30-10v40l-30 10zM454 262l30-10v44l-30 10z" fill="#c5d1db"/><path d="M344 262h38v68h-38z" fill="#2dd4bf"/><path d="M274 262v68M253 188v42M323 188v42M393 188v42M210 246h226l66-22M210 350h226M210 344v12M436 344v12M344 344v12" fill="none"/></g>
 </svg>
 <small>Gestrichelt ist, was Sie noch nicht gewählt haben.</small>
 </div>
@@ -75,21 +111,21 @@ nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px 0 2
 
 <style>
 .cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,4vw,60px);margin-bottom:0}.cmp p{margin-top:14px}
-.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.seg button{border:1px solid var(--line);border-radius:999px;background:none;padding:6px 16px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.bar{margin-bottom:18px}.bar div{display:flex;justify-content:space-between;gap:12px;align-items:end}.bar b{font-size:26px;letter-spacing:-.02em}.bar i{display:block;height:46px;border-radius:4px;background:var(--line);margin-top:4px;transition:width .4s}.bar.w i{background:var(--yel)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.seg button{border:1px solid var(--line);background:none;padding:6px 16px}.seg [aria-pressed=true]{background:var(--acc);color:var(--on)}
+.bar{margin-bottom:18px}.bar div{display:flex;justify-content:space-between;gap:12px;align-items:end}.bar b{flex:none;font-size:clamp(21px,2.4vw,26px);letter-spacing:-.02em}.bar i{display:block;height:46px;background:#3a4753;margin-top:4px;transition:width .4s}.bar.w i{background:var(--acc)}
 @media(max-width:760px){.cmp{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="vergleich"><div class="wrap cmp">
-<div><h2>Bis zum Entwurf: HOAI und BIT-Atelier</h2><p>Die HOAI ist die Honorarordnung für Architekten. Ihre Werte sind seit 2021 nicht mehr bindend, dienen aber weiter als Orientierung.</p>
-<p class="soft">Gerechnet: Leistungsphasen 1 bis 3 (24 %), Honorarzone III, Basissatz, plus 19 % USt. Der Umfang ist nicht ganz gleich: Unser Paket enthält eine Kostenschätzung statt der Kostenberechnung und eine feste Zahl an Änderungsrunden.</p></div>
-<div><p style="margin:0 0 8px;font-weight:500">Anrechenbare Baukosten, netto</p><div class="seg" id="seg"></div>
-<div class="bar"><div><span>HOAI-Basissatz, bis zum Entwurf</span><b class="n" id="hv"></b></div><i id="hb"></i></div>
-<div class="bar w"><div><span>BIT-Atelier, Vorentwurf und Entwurf</span><b class="n" id="bv"></b></div><i id="bb"></i></div>
-<p id="diff" style="font-size:18px;font-weight:700"></p></div>
+<div><h2>Zur Einordnung: der HOAI-Orientierungswert</h2><p>Die HOAI ist die Honorarordnung für Architekten. Ihre Werte sind seit 2021 nicht mehr bindend, dienen aber weiter als Orientierung.</p>
+<p><b>Kein direkter Vergleich:</b> Der Umfang ist unterschiedlich. Unser Paket enthält eine Kostenschätzung statt der Kostenberechnung und eine feste Zahl an Änderungsrunden.</p>
+<p class="soft">HOAI-Wert gerechnet mit Leistungsphasen 1 bis 3 (24 %), Honorarzone III, Basissatz, plus 19 % USt.</p></div>
+<div><p style="margin:0 0 8px;font-weight:600">Anrechenbare Baukosten, netto</p><div class="seg" id="seg"></div>
+<div class="bar"><div><span>HOAI-Orientierungswert, Leistungsphasen 1 bis 3</span><b class="n" id="hv"></b></div><i id="hb"></i></div>
+<div class="bar w"><div><span>Festpreis für Vorentwurf und Entwurf</span><b class="n" id="bv"></b></div><i id="bb"></i></div></div>
 </div></section>
 
 <style>
-.dark{background:#000;color:#fff}.dark ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.dark li{border-top:6px solid var(--yel);padding-top:14px}.dark li p{color:#d0d0d0}
+.dark{background:var(--deep)}.dark ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.dark li{border-top:2px solid var(--acc);padding-top:14px}.dark li p{color:var(--soft)}
 @media(max-width:860px){.dark ol{grid-template-columns:1fr 1fr}}@media(max-width:480px){.dark ol{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band dark" id="ablauf"><div class="wrap"><h2>Gearbeitet wird erst nach Ihrem Ja</h2>
@@ -99,10 +135,12 @@ nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px 0 2
 <li><h3>Pläne erhalten</h3><p>Der Rest folgt bei Übergabe, zahlbar in 14 Tagen.</p></li></ol></div></section>
 
 <style>
-.ref{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:28px}.ref figure{margin:0}.ref img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;margin-bottom:12px}.ref p{color:var(--soft)}
+.ref article{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}.ref img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:8/5}.ref img:first-child{grid-column:1/4;grid-row:1/3}
+.ref div{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:8px 40px;margin-top:12px}.ref h3{font-size:24px}.ref p{color:var(--soft)}.ref ul{margin:0;padding:0;list-style:none}.ref li{border-top:1px solid var(--line);padding:8px 0}
+@media(max-width:700px){.ref article{grid-template-columns:1fr 1fr}.ref img:first-child{grid-column:1/-1;grid-row:auto}.ref div{grid-template-columns:minmax(0,1fr)}}
 </style>
 <!-- Stays hidden until REF in the script has entries -->
-<section class="band" id="projekte" hidden><div class="wrap"><h2>Ausgewählte Projekte</h2><div class="ref" id="ref"></div></div></section>
+<section class="band" id="projekte" hidden><div class="wrap"><h2>Aus der laufenden Arbeit</h2><div class="ref" id="ref"></div></div></section>
 
 <style>
 .qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 40px;margin-top:28px}.qa p{color:var(--soft)}
@@ -117,9 +155,9 @@ nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px 0 2
 </div></div></section>
 
 <style>
-.ask{background:var(--yel);color:#000}.ask .cfg{align-items:start}.ask dl{margin:24px 0 0;display:grid;gap:12px}.ask dt{font-size:14px}.ask dd{margin:0;font-weight:700;font-size:18px;overflow-wrap:anywhere}
-form{display:grid;gap:14px}label.f{display:grid;gap:4px;font-weight:500;font-size:15px}.f input,.f textarea,.f select{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--soft);border-radius:8px;background:var(--bg);font-weight:400;font-size:16px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--fill);border-radius:8px;padding:14px;margin:0;font:14px/1.5 Inter,sans-serif}.acts{display:flex;flex-wrap:wrap;gap:10px}
+.ask{background:var(--deep)}.ask .cfg{align-items:start}.ask dl{margin:24px 0 0;display:grid;gap:12px}.ask dt{font-size:14px}.ask dd{margin:0;font-weight:700;font-size:18px;overflow-wrap:anywhere}
+form{display:grid;gap:14px}label.f{display:grid;gap:4px;font-weight:600;font-size:15px}.f input,.f textarea,.f select{width:100%;min-height:46px;padding:10px 12px;border:1px solid #6d7b88;background:var(--bg);font-weight:400;font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--fill);padding:14px;margin:0;font:14px/1.55 var(--mono)}.acts{display:flex;flex-wrap:wrap;gap:10px}
 footer{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 24px}@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band ask" id="anfrage"><div class="wrap cfg">
@@ -129,7 +167,7 @@ footer{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 24px
 <div class="two"><label class="f">Name<input id="name" autocomplete="name"></label><label class="f">Ort des Grundstücks<input id="ort"></label></div>
 <label class="f">Vorhaben<select id="art"><option>Neubau Einfamilienhaus</option><option>Umbau oder Sanierung</option><option>Anbau oder Aufstockung</option><option>Etwas anderes</option></select></label>
 <label class="f">Was soll ich wissen?<textarea id="msg" rows="3"></textarea></label>
-<div><p style="font-weight:500;font-size:15px;margin-bottom:4px">Ihre Anfrage</p><pre id="txt"></pre></div>
+<div><p style="font-weight:600;font-size:15px;margin-bottom:4px">Ihre Anfrage</p><pre id="txt"></pre></div>
 <div class="acts"><a class="btn" id="wa" href="/#kontakt" target="_blank" rel="noopener">Per WhatsApp senden</a><a class="btn o" id="mail" href="/#kontakt">In E-Mail öffnen</a><button class="btn o" id="copy" type="button">Text kopieren</button></div>
 <p class="soft" id="stat" role="status" style="font-size:14px">Die Seite verschickt nichts selbst. WhatsApp oder Ihr Mailprogramm öffnet sich mit dem fertigen Text, und Sie tippen dort auf Senden. Bei WhatsApp gelten dessen Datenschutzbestimmungen.</p>
 </form></div></section>
@@ -148,10 +186,11 @@ const M=[['M1','Vorentwurf','Bestand, Bebauungsplan, Raumprogramm, 1 Vorentwurf'
 const P=[['Erste Idee',['M1']],['Entwurf',['M1','M2']],['Entwurf und Sparen',['M1','M2','M3']],['Bis zur Baufirma',['M1','M2','M3','M6','M7']]];
 // HOAI § 35 fee table, zone III, basic rate (net EUR) by chargeable costs; phases 1-3 = 2+7+15 % (§ 34)
 const H={200000:27863,300000:39981,500000:62900,750000:89927,1000000:115675};
-// Reference projects: {t:'title',o:'place, year',x:'what was done',b:'img/file.jpg',alt:'what the picture shows'}
+// Reference projects: {t:'title',o:'place, year, stage',x:'what was done',f:['fact'],b:[['/assets/img/projekte/a.webp','alt text'],…three pictures, first one large]}
+// Client projects only with the client's written consent, never with address, name or costs.
 const REF=[];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
-$('ref').innerHTML=REF.map(p=>`<figure><img src="${esc(p.b)}" alt="${esc(p.alt)}" loading="lazy"><figcaption><h3>${esc(p.t)}</h3><p>${esc(p.o)}</p><p>${esc(p.x)}</p></figcaption></figure>`).join('');
+$('ref').innerHTML=REF.map(p=>`<article>${p.b.map(b=>`<img src="${esc(b[0])}" alt="${esc(b[1])}" loading="lazy">`).join('')}<div><section><h3>${esc(p.t)}</h3><p>${esc(p.o)}</p><p style="margin-top:10px">${esc(p.x)}</p></section><ul>${p.f.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div></article>`).join('');
 $('projekte').hidden=$('nref').hidden=!REF.length;
 let S={sel:['M1','M2'],h:0,k:500000};
 const net=a=>M.reduce((s,m)=>s+(a.includes(m[0])&&m[3]||0),0);
@@ -170,7 +209,7 @@ const draw=()=>{const t=net(S.sel)+S.h*RATE,open=S.sel.includes('M5');
  const hv=g(H[S.k]*.24),bv=g(net(['M1','M2'])),mx=g(H[1000000]*.24);
  document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===S.k));
  $('hv').textContent=eur(Math.round(hv));$('bv').textContent=eur(bv);$('hb').style.width=hv/mx*100+'%';$('bb').style.width=bv/mx*100+'%';
- $('diff').textContent=`${eur(Math.round(hv-bv))} weniger als der HOAI-Basissatz`;mailText()};
+ mailText()};
 const up=()=>{draw();save()};
 $('pre').onclick=e=>{const b=e.target.closest('[data-p]');if(b){S.sel=[...P[b.dataset.p][1]];up()}};
 $('mods').onchange=e=>{const v=e.target.value;S.sel=e.target.checked?[...S.sel,v]:S.sel.filter(x=>x!==v);up()};
