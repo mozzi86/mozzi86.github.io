@@ -316,6 +316,8 @@ try {
     p.on('pageerror', (f) => meld.push(f.message));
     await p.goto(B + '?lang=de', { waitUntil: 'networkidle' });
     const vorher = anfragen.length;
+    ok(!(await p.locator('#honorarrechner .honorar__felder').isVisible()), 'HOAI-Rechner ist zugeklappt (nur Vergleichswert)');
+    await p.click('#honorarrechner .honorar__mehr > summary');
     const betrag = async () => (await p.locator('#h-ergebnis .honorar__summe').textContent()).trim();
     const erwartet = (k, z, s, bild, ph) => p.evaluate(([k, z, s, bild, ph]) => window.bitHoai.rechne({ kostenEuro: k, zone: z, positionProzent: s, leistungsbild: bild, phasen: ph }).summe.betrag, [k, z, s, bild, ph]);
     const fmt = (x) => new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, minimumFractionDigits: 0 }).format(x);

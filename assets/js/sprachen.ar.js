@@ -633,10 +633,8 @@
     'يعمل التطبيق دون اتصال ودون أي خادم تابع لي — ولا يعتمد على شيء يمكن لأحد إيقافه.',
 
   /* HOAI fee calculator (93-08) */
-  'Was kostet die Planung nach HOAI?':
-    'كم تكلفة التصميم وفق HOAI؟',
-  'Ein Überschlag nach der Honorartafel der HOAI 2021 — ohne Anmeldung, gerechnet in Ihrem Browser; nichts verlässt Ihr Gerät. Jede Zahl steht mit ihrer Herleitung da.':
-    'تقدير وفق جدول الأتعاب في لائحة HOAI 2021 الألمانية (أتعاب المعماريين والمهندسين) — دون تسجيل، ويُحسب في متصفحكم؛ ولا يغادر شيء جهازكم. وكل رقم مرفق بطريقة اشتقاقه.',
+  'Zum Vergleich: Honorar nach HOAI': 'للمقارنة: الأتعاب وفق HOAI',
+  'An der HOAI-Tafel orientieren sich viele Büros. Sie ist seit 2021 nicht mehr bindend, andere Anbieter können darüber oder darunter liegen. Es ist nicht mein Preis, sondern ein Vergleichswert.': 'تسترشد مكاتب كثيرة بجدول HOAI. لم يعد ملزماً منذ 2021، وقد تكون أسعار الآخرين أعلى أو أقل. هذا ليس سعري بل قيمة للمقارنة.',
   'Leistungsbild':
     'نوع الخدمة',
   'Gebäude':
@@ -760,8 +758,7 @@
     'مشروعك البنائي، <em>بتخطيط آمن</em>.',
   'Ich begleite Neubau, Umbau und Sanierung von der ersten Idee bis zur Übergabe — als eingetragener Architekt und mit einem Master in klimaoptimiertem Bauen der TU München. Gestaltung, Genehmigung und Energiebilanz denke ich von Anfang an zusammen, damit Ihr Haus gut aussieht, sich gut anfühlt und wenig verbraucht.':
     'أرافق البناء الجديد والتحويل والترميم من الفكرة الأولى حتى التسليم، بصفتي معمارياً مسجّلاً وحاصلاً على ماجستير في البناء المتوافق مع المناخ من جامعة ميونخ التقنية. أفكر في التصميم والترخيص وميزان الطاقة معاً منذ البداية، ليبدو بيتك جميلاً ويكون مريحاً وقليل الاستهلاك.',
-  'Abgerechnet wird transparent nach der Honorarordnung (HOAI) oder, beim Einfamilienhaus, zum Festpreis je Planungspaket. Beides rechnen Sie selbst — ohne Anmeldung.':
-    'تُحتسب الأتعاب بشفافية وفق نظام الأتعاب الألماني (HOAI)، أو بسعر ثابت لكل حزمة تخطيط في حالة البيت العائلي. ويمكنكم حساب الاثنين بأنفسكم دون تسجيل.',
+  'Beim Einfamilienhaus gilt ein Festpreis je Planungspaket, sonst ein schriftliches Angebot vorab. Zum Vergleich steht weiter unten ein HOAI-Rechner.': 'للبيت العائلي سعر ثابت لكل حزمة تخطيط، ولغيره عرض مكتوب مسبقاً. وللمقارنة توجد في الأسفل حاسبة HOAI.',
   'Planungspakete zum Festpreis':
     'حزم تخطيط بسعر ثابت (بالألمانية)',
   '<a href="/planungspakete/" hreflang="de">Einfamilienhaus: Planungspakete zum Festpreis wählen →</a>':
@@ -842,10 +839,8 @@
     '<b>رخصة MIT</b><span>BIT-Atelier وBIT-PDF للتنزيل</span>',
   'Honorar':
     'الأتعاب',
-  'Transparent <em>nach HOAI</em>.':
-    'بشفافية <em>وفق HOAI</em>.',
-  'Ihr Architektenhonorar richtet sich nach der Honorarordnung (HOAI 2021): nach den anrechenbaren Kosten, der Honorarzone und den beauftragten Leistungsphasen. Den Überschlag rechnen Sie hier selbst — das verbindliche Angebot folgt nach dem Erstgespräch.':
-    'تُحدَّد أتعاب المعماري وفق لائحة الأتعاب الألمانية (HOAI 2021): حسب التكاليف المحتسبة، وفئة الأتعاب، ومراحل العمل المكلَّف بها. احسب التقدير هنا بنفسك — ويأتي العرض الملزم بعد اللقاء الأول.',
+  'HOAI-Vergleichswert berechnen': 'احسب قيمة HOAI للمقارنة',  'Große Pläne. <em>Kleiner Preis.</em>': 'خطط كبيرة. <em>وسعر صغير.</em>',
+  'Für das Einfamilienhaus wählen Sie Planungspakete zum Festpreis. Für jedes andere Vorhaben erhalten Sie nach dem Erstgespräch ein schriftliches Angebot.': 'للبيت العائلي تختارون حزم تخطيط بسعر ثابت. ولأي مشروع آخر تحصلون على عرض مكتوب بعد اللقاء الأول.',
   'Haftungsausschluss':
     'إخلاء المسؤولية',
   'BIT-Atelier, BIT-PDF und die Installationsskripte sind freie Software unter der MIT-Lizenz und werden ohne Gewährleistung bereitgestellt; die Nutzung erfolgt auf eigene Gefahr. Ergebnisse der Werkzeuge und Skripte — Prüfberichte, Mengen, Kennwerte — sind Arbeitshilfen. Sie ersetzen keine formelle bautechnische, statische oder rechtliche Prüfung durch die verantwortlichen Objekt- und Fachplaner.':

@@ -28,7 +28,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1200px;margin:auto}
-h1,h2,h3{font-family:var(--display)}h1,h2{font-weight:700;letter-spacing:-.035em;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(28px,3.4vw,42px)}h2{font-size:clamp(25px,3.2vw,38px);hyphens:auto;overflow-wrap:anywhere}h3{font-size:17px;margin:0 0 4px}
+h1,h2,h3{font-family:var(--display)}h1,h2{font-weight:700;letter-spacing:-.035em;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(40px,5.4vw,66px);line-height:1}h1 span{color:var(--acc)}h2{font-size:clamp(25px,3.2vw,38px);hyphens:auto;overflow-wrap:anywhere}h3{font-size:17px;margin:0 0 4px}
 p{margin:0;max-width:66ch}a{color:inherit}.n{white-space:nowrap;font-variant-numeric:tabular-nums}.soft{color:var(--soft)}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -91,8 +91,8 @@ nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px 0 2
 <p class="wm">BIT<span>·</span>ATELIER</p>
 <div class="cfg">
 <div class="left">
-<h1>Ihr Architekt zum kleinen Festpreis</h1>
-<p>Wählen Sie, was Sie brauchen. Den Preis sehen Sie sofort, die Anfrage ist kostenlos und unverbindlich.</p>
+<h1>Große Pläne.<br><span>Kleiner Preis.</span></h1>
+<p>Ihr Architekt zum Festpreis: Wählen Sie, was Sie brauchen. Den Preis sehen Sie sofort, die Anfrage ist kostenlos und unverbindlich.</p>
 <svg id="haus" viewBox="0 0 640 372" role="img" aria-label="Zeichnung eines Einfamilienhauses, die mit jedem gewählten Modul vollständiger wird">
 <g class="p" data-m="M8"><circle cx="556" cy="62" r="34" fill="#fff"/><path d="M566 330v-62h10v62z" fill="#7d8b9c"/><circle cx="571" cy="232" r="46" fill="#5f8f80"/><path d="M20 330v-40h7v40z" fill="#7d8b9c"/><circle cx="23.500" cy="268" r="30" fill="#5f8f80"/></g>
 <g class="p" data-m="M6"><path d="M44 28h58l14 14v74H44z" fill="#fff"/><path d="M102 28v14h14M56 56h46M56 70h46M56 84h46M56 98h28" fill="none"/></g>
@@ -110,17 +110,17 @@ nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px 0 2
 </div></div></div></header>
 
 <style>
-.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,4vw,60px);margin-bottom:0}.cmp p{margin-top:14px}
-.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.seg button{border:1px solid var(--line);background:none;padding:6px 16px}.seg [aria-pressed=true]{background:var(--acc);color:var(--on)}
-.bar{margin-bottom:18px}.bar div{display:flex;justify-content:space-between;gap:12px;align-items:end}.bar b{flex:none;font-size:clamp(21px,2.4vw,26px);letter-spacing:-.02em}.bar i{display:block;height:46px;background:#3a4753;margin-top:4px;transition:width .4s}.bar.w i{background:var(--acc)}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,4vw,60px);margin-bottom:0;font-size:15px}.cmp h2{font-size:22px}.cmp p{margin-top:8px}#vergleich{padding-block:clamp(24px,3vw,40px)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.seg button{border:1px solid var(--line);background:none;padding:6px 16px}.seg [aria-pressed=true]{background:var(--acc);color:var(--on)}
+.bar{margin-bottom:10px}.bar div{display:flex;justify-content:space-between;gap:12px;align-items:end}.bar b{flex:none;font-size:18px;letter-spacing:-.02em}.bar i{display:block;height:14px;background:#3a4753;margin-top:4px;transition:width .4s}.bar.w i{background:var(--acc)}
 @media(max-width:760px){.cmp{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="vergleich"><div class="wrap cmp">
-<div><h2>Zur Einordnung: der HOAI-Orientierungswert</h2><p>Die HOAI ist die Honorarordnung für Architekten. Ihre Werte sind seit 2021 nicht mehr bindend, dienen aber weiter als Orientierung.</p>
-<p><b>Kein direkter Vergleich:</b> Der Umfang ist unterschiedlich. Unser Paket enthält eine Kostenschätzung statt der Kostenberechnung und eine feste Zahl an Änderungsrunden.</p>
+<div><h2>Zum Vergleich: Honorar nach HOAI</h2><p>An der HOAI orientieren sich viele Büros. Sie ist seit 2021 nicht mehr bindend, andere Anbieter können darüber oder darunter liegen.</p>
+<p class="soft">Der Umfang ist nicht ganz gleich: Mein Paket enthält eine Kostenschätzung statt der Kostenberechnung und eine feste Zahl an Änderungsrunden.</p>
 <p class="soft">HOAI-Wert gerechnet mit Leistungsphasen 1 bis 3 (24 %), Honorarzone III, Basissatz, plus 19 % USt.</p></div>
 <div><p style="margin:0 0 8px;font-weight:600">Anrechenbare Baukosten, netto</p><div class="seg" id="seg"></div>
-<div class="bar"><div><span>HOAI-Orientierungswert, Leistungsphasen 1 bis 3</span><b class="n" id="hv"></b></div><i id="hb"></i></div>
+<div class="bar"><div><span>Orientierungswert nach HOAI, Leistungsphasen 1 bis 3</span><b class="n" id="hv"></b></div><i id="hb"></i></div>
 <div class="bar w"><div><span>Festpreis für Vorentwurf und Entwurf</span><b class="n" id="bv"></b></div><i id="bb"></i></div></div>
 </div></section>
 

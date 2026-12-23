@@ -109,6 +109,8 @@ html.perspektive-wechsel main>:not(#perspektive),html.perspektive-wechsel .persp
 .beleg__links{display:flex;gap:.6rem;flex-wrap:wrap}
 
 /* --- HOAI fee calculator (93-08) ------------------------------------------ */
+.honorar{padding:1rem 1.2rem}.honorar h3{font-size:.95rem}.honorar .finder__unter{font-size:.84rem;margin-bottom:.6rem}
+.honorar__mehr>summary{cursor:pointer;color:var(--accent);font-size:.88rem;min-height:2.75rem;display:list-item;line-height:2.75rem}
 .honorar__felder{display:grid;gap:1.1rem}
 #h-satz{accent-color:var(--accent);padding:0;min-height:0}
 @media(min-width:60rem){.honorar__felder{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem 1.6rem}
@@ -884,8 +886,9 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
            no total fee and would be read as one). -->
       <div class="kopfzeile" data-persona="bauherren">
         <p class="auge">Honorar</p>
-        <h2>Transparent <em>nach HOAI</em>.</h2>
-        <p class="unter">Ihr Architektenhonorar richtet sich nach der Honorarordnung (HOAI 2021): nach den anrechenbaren Kosten, der Honorarzone und den beauftragten Leistungsphasen. Den Überschlag rechnen Sie hier selbst — das verbindliche Angebot folgt nach dem Erstgespräch.</p>
+        <h2>Große Pläne. <em>Kleiner Preis.</em></h2>
+        <p class="unter">Für das Einfamilienhaus wählen Sie Planungspakete zum Festpreis. Für jedes andere Vorhaben erhalten Sie nach dem Erstgespräch ein schriftliches Angebot.</p>
+        <div style="margin-top:1.2rem"><a class="btn btn--klein" href="/planungspakete/" hreflang="de">Planungspakete zum Festpreis</a></div>
       </div>
       <div class="kopfzeile" data-persona="entwickler planer">
         <p class="auge">BIM-Leistungspakete</p>
@@ -983,8 +986,10 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
            no request — nothing leaves the device. Own classes (honorar__…),
            because the package finder binds every .finder__wahl on the page. -->
       <div class="finder honorar" id="honorarrechner" data-persona="bauherren entwickler">
-        <h3>Was kostet die Planung nach HOAI?</h3>
-        <p class="finder__unter">Ein Überschlag nach der Honorartafel der HOAI 2021 — ohne Anmeldung, gerechnet in Ihrem Browser; nichts verlässt Ihr Gerät. Jede Zahl steht mit ihrer Herleitung da.</p>
+        <h3>Zum Vergleich: Honorar nach HOAI</h3>
+        <p class="finder__unter">An der HOAI-Tafel orientieren sich viele Büros. Sie ist seit 2021 nicht mehr bindend, andere Anbieter können darüber oder darunter liegen. Es ist nicht mein Preis, sondern ein Vergleichswert.</p>
+        <details class="honorar__mehr">
+        <summary><span>HOAI-Vergleichswert berechnen</span></summary>
         <div class="honorar__felder">
           <fieldset class="finder__frage honorar__frage">
             <legend><span>Leistungsbild</span></legend>
@@ -1038,6 +1043,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
         </div>
         <div class="honorar__ergebnis" id="h-ergebnis" data-nicht-uebersetzen aria-live="polite"></div>
         <p class="honorar__fuss">Unverbindlicher Überschlag. HOAI 2021, Honorartafel § 35 Abs. 1 (Gebäude und Innenräume) und Leistungsanteile § 34 Abs. 3; Tafel geprüft am 27.09.2026, Stand dieser Seite 12.10.2026. Netto, ohne Umbauzuschlag, Nebenkosten, Besondere Leistungen und Umsatzsteuer. Unter 25.000 € und über 25 Mio. € anrechenbarer Kosten ist das Honorar frei vereinbar.</p>
+        </details>
       </div>
       <p class="fussnote" data-persona="entwickler planer">Alle Preise netto zzgl. gesetzlicher Umsatzsteuer. Bepreisung
         orientiert an den Vergütungsempfehlungen für BIM-Management (AHO/DVP: üblich 20–25 %

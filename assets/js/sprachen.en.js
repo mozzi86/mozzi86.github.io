@@ -630,10 +630,8 @@
     'The app runs offline and without any server of mine — it depends on nothing that someone could switch off.',
 
   /* HOAI fee calculator (93-08) */
-  'Was kostet die Planung nach HOAI?':
-    'What does the design cost under the HOAI?',
-  'Ein Überschlag nach der Honorartafel der HOAI 2021 — ohne Anmeldung, gerechnet in Ihrem Browser; nichts verlässt Ihr Gerät. Jede Zahl steht mit ihrer Herleitung da.':
-    'An estimate from the fee table of the German HOAI 2021 (fee scale for architects and engineers) — no sign-up, calculated in your browser; nothing leaves your device. Every figure comes with its derivation.',
+  'Zum Vergleich: Honorar nach HOAI': 'For comparison: fee under the HOAI',
+  'An der HOAI-Tafel orientieren sich viele Büros. Sie ist seit 2021 nicht mehr bindend, andere Anbieter können darüber oder darunter liegen. Es ist nicht mein Preis, sondern ein Vergleichswert.': 'Many practices use the HOAI fee table as orientation. It has not been binding since 2021, and other providers may charge more or less. It is not my price but a reference value.',
   'Leistungsbild':
     'Service profile',
   'Gebäude':
@@ -757,8 +755,7 @@
     'Your building project, <em>planned with certainty</em>.',
   'Ich begleite Neubau, Umbau und Sanierung von der ersten Idee bis zur Übergabe — als eingetragener Architekt und mit einem Master in klimaoptimiertem Bauen der TU München. Gestaltung, Genehmigung und Energiebilanz denke ich von Anfang an zusammen, damit Ihr Haus gut aussieht, sich gut anfühlt und wenig verbraucht.':
     'I accompany new builds, conversions and refurbishments from the first idea to handover — as a registered architect with a master\'s degree in climate-responsive design from TU Munich. Design, permit and energy balance are thought through together from the start, so your house looks good, feels good and uses little energy.',
-  'Abgerechnet wird transparent nach der Honorarordnung (HOAI) oder, beim Einfamilienhaus, zum Festpreis je Planungspaket. Beides rechnen Sie selbst — ohne Anmeldung.':
-    'Fees follow the German fee schedule (HOAI) transparently or, for a single-family house, a fixed price per planning package. You can work out both yourself — no sign-up.',
+  'Beim Einfamilienhaus gilt ein Festpreis je Planungspaket, sonst ein schriftliches Angebot vorab. Zum Vergleich steht weiter unten ein HOAI-Rechner.': 'For a single-family house there is a fixed price per planning package, otherwise a written offer in advance. A HOAI calculator for comparison is further down.',
   'Planungspakete zum Festpreis':
     'Fixed-price planning packages (in German)',
   '<a href="/planungspakete/" hreflang="de">Einfamilienhaus: Planungspakete zum Festpreis wählen →</a>':
@@ -839,10 +836,8 @@
     '<b>MIT licence</b><span>BIT-Atelier and BIT-PDF to download</span>',
   'Honorar':
     'Fees',
-  'Transparent <em>nach HOAI</em>.':
-    'Transparent, <em>under the HOAI</em>.',
-  'Ihr Architektenhonorar richtet sich nach der Honorarordnung (HOAI 2021): nach den anrechenbaren Kosten, der Honorarzone und den beauftragten Leistungsphasen. Den Überschlag rechnen Sie hier selbst — das verbindliche Angebot folgt nach dem Erstgespräch.':
-    'Your architect\'s fee follows the German fee scale (HOAI 2021): the eligible costs, the fee zone and the commissioned work stages. Work out the estimate here yourself — the binding offer follows after the first meeting.',
+  'HOAI-Vergleichswert berechnen': 'Calculate the HOAI reference value',  'Große Pläne. <em>Kleiner Preis.</em>': 'Big plans. <em>Small price.</em>',
+  'Für das Einfamilienhaus wählen Sie Planungspakete zum Festpreis. Für jedes andere Vorhaben erhalten Sie nach dem Erstgespräch ein schriftliches Angebot.': 'For a single-family house you choose fixed-price planning packages. For any other project you receive a written offer after the first meeting.',
   'Haftungsausschluss':
     'Disclaimer',
   'BIT-Atelier, BIT-PDF und die Installationsskripte sind freie Software unter der MIT-Lizenz und werden ohne Gewährleistung bereitgestellt; die Nutzung erfolgt auf eigene Gefahr. Ergebnisse der Werkzeuge und Skripte — Prüfberichte, Mengen, Kennwerte — sind Arbeitshilfen. Sie ersetzen keine formelle bautechnische, statische oder rechtliche Prüfung durch die verantwortlichen Objekt- und Fachplaner.':

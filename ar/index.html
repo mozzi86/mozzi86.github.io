@@ -239,6 +239,8 @@ html.perspektive-wechsel main>:not(#perspektive),html.perspektive-wechsel .persp
 .beleg__links{display:flex;gap:.6rem;flex-wrap:wrap}
 
 /* --- HOAI fee calculator (93-08) ------------------------------------------ */
+.honorar{padding:1rem 1.2rem}.honorar h3{font-size:.95rem}.honorar .finder__unter{font-size:.84rem;margin-bottom:.6rem}
+.honorar__mehr>summary{cursor:pointer;color:var(--accent);font-size:.88rem;min-height:2.75rem;display:list-item;line-height:2.75rem}
 .honorar__felder{display:grid;gap:1.1rem}
 #h-satz{accent-color:var(--accent);padding:0;min-height:0}
 @media(min-width:60rem){.honorar__felder{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem 1.6rem}
@@ -996,7 +998,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
         <div>
           <h2>مشروعك البنائي، <em>بتخطيط آمن</em>.</h2>
           <p class="perspektive__text">أرافق البناء الجديد والتحويل والترميم من الفكرة الأولى حتى التسليم، بصفتي معمارياً مسجّلاً وحاصلاً على ماجستير في البناء المتوافق مع المناخ من جامعة ميونخ التقنية. أفكر في التصميم والترخيص وميزان الطاقة معاً منذ البداية، ليبدو بيتك جميلاً ويكون مريحاً وقليل الاستهلاك.</p>
-          <p class="perspektive__hinweis">تُحتسب الأتعاب بشفافية وفق نظام الأتعاب الألماني (HOAI)، أو بسعر ثابت لكل حزمة تخطيط في حالة البيت العائلي. ويمكنكم حساب الاثنين بأنفسكم دون تسجيل.</p>
+          <p class="perspektive__hinweis">للبيت العائلي سعر ثابت لكل حزمة تخطيط، ولغيره عرض مكتوب مسبقاً. وللمقارنة توجد في الأسفل حاسبة HOAI.</p>
           <div class="perspektive__tun"><a class="btn" href="#kontakt" data-herkunft="Bauherren" data-art="Planung (LPH 1–9)">حدّد موعداً لأول لقاء حول مشروعك</a>
             <a class="btn btn--geist" href="/planungspakete/" hreflang="de">حزم تخطيط بسعر ثابت (بالألمانية)</a>
             <a class="btn btn--geist" href="anfrage/">استبيان البيت العائلي</a></div>
@@ -1338,8 +1340,9 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
            no total fee and would be read as one). -->
       <div class="kopfzeile" data-persona="bauherren">
         <p class="auge">الأتعاب</p>
-        <h2>بشفافية <em>وفق HOAI</em>.</h2>
-        <p class="unter">تُحدَّد أتعاب المعماري وفق لائحة الأتعاب الألمانية (HOAI 2021): حسب التكاليف المحتسبة، وفئة الأتعاب، ومراحل العمل المكلَّف بها. احسب التقدير هنا بنفسك — ويأتي العرض الملزم بعد اللقاء الأول.</p>
+        <h2>خطط كبيرة. <em>وسعر صغير.</em></h2>
+        <p class="unter">للبيت العائلي تختارون حزم تخطيط بسعر ثابت. ولأي مشروع آخر تحصلون على عرض مكتوب بعد اللقاء الأول.</p>
+        <div style="margin-top:1.2rem"><a class="btn btn--klein" href="/planungspakete/" hreflang="de">حزم تخطيط بسعر ثابت (بالألمانية)</a></div>
       </div>
       <div class="kopfzeile" data-persona="entwickler planer">
         <p class="auge">حزم خدمات نمذجة معلومات البناء</p>
@@ -1433,8 +1436,10 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
            no request — nothing leaves the device. Own classes (honorar__…),
            because the package finder binds every .finder__wahl on the page. -->
       <div class="finder honorar" id="honorarrechner" data-persona="bauherren entwickler">
-        <h3>كم تكلفة التصميم وفق HOAI؟</h3>
-        <p class="finder__unter">تقدير وفق جدول الأتعاب في لائحة HOAI 2021 الألمانية (أتعاب المعماريين والمهندسين) — دون تسجيل، ويُحسب في متصفحكم؛ ولا يغادر شيء جهازكم. وكل رقم مرفق بطريقة اشتقاقه.</p>
+        <h3>للمقارنة: الأتعاب وفق HOAI</h3>
+        <p class="finder__unter">تسترشد مكاتب كثيرة بجدول HOAI. لم يعد ملزماً منذ 2021، وقد تكون أسعار الآخرين أعلى أو أقل. هذا ليس سعري بل قيمة للمقارنة.</p>
+        <details class="honorar__mehr">
+        <summary><span>احسب قيمة HOAI للمقارنة</span></summary>
         <div class="honorar__felder">
           <fieldset class="finder__frage honorar__frage">
             <legend><span>نوع الخدمة</span></legend>
@@ -1488,6 +1493,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
         </div>
         <div class="honorar__ergebnis" id="h-ergebnis" data-nicht-uebersetzen="" aria-live="polite"><div><p class="finder__auge">أتعاب المراحل المختارة (100 %)</p><p class="honorar__summe">‏214,108&nbsp;€</p><p class="honorar__klein">النطاق من المعدل الأساسي إلى الأعلى: ‏214,108&nbsp;€ – ‏267,034&nbsp;€</p></div><div class="honorar__tabelle-rahmen"><table class="honorar__tabelle"><thead><tr><th>مرحلة الخدمة</th><th>الحصة</th><th>المعدل الأساسي</th><th>المعدل الأعلى</th><th>المختار</th></tr></thead><tbody><tr><td>1 · تحديد الأسس</td><td>2 %</td><td>‏4,282.16&nbsp;€</td><td>‏5,340.68&nbsp;€</td><td>‏4,282.16&nbsp;€</td></tr><tr><td>2 · التصميم الأولي</td><td>7 %</td><td>‏14,987.56&nbsp;€</td><td>‏18,692.38&nbsp;€</td><td>‏14,987.56&nbsp;€</td></tr><tr><td>3 · التصميم التطويري</td><td>15 %</td><td>‏32,116.20&nbsp;€</td><td>‏40,055.10&nbsp;€</td><td>‏32,116.20&nbsp;€</td></tr><tr><td>4 · تخطيط الترخيص</td><td>3 %</td><td>‏6,423.24&nbsp;€</td><td>‏8,011.02&nbsp;€</td><td>‏6,423.24&nbsp;€</td></tr><tr><td>5 · التصميم التنفيذي</td><td>25 %</td><td>‏53,527.00&nbsp;€</td><td>‏66,758.50&nbsp;€</td><td>‏53,527.00&nbsp;€</td></tr><tr><td>6 · التحضير للترسية</td><td>10 %</td><td>‏21,410.80&nbsp;€</td><td>‏26,703.40&nbsp;€</td><td>‏21,410.80&nbsp;€</td></tr><tr><td>7 · المشاركة في الترسية</td><td>4 %</td><td>‏8,564.32&nbsp;€</td><td>‏10,681.36&nbsp;€</td><td>‏8,564.32&nbsp;€</td></tr><tr><td>8 · الإشراف على التنفيذ والتوثيق</td><td>32 %</td><td>‏68,514.56&nbsp;€</td><td>‏85,450.88&nbsp;€</td><td>‏68,514.56&nbsp;€</td></tr><tr><td>9 · متابعة ما بعد التسليم</td><td>2 %</td><td>‏4,282.16&nbsp;€</td><td>‏5,340.68&nbsp;€</td><td>‏4,282.16&nbsp;€</td></tr></tbody><tfoot><tr><td>المجموع</td><td>100 %</td><td>‏214,108.00&nbsp;€</td><td>‏267,034.00&nbsp;€</td><td>‏214,108.00&nbsp;€</td></tr></tfoot></table></div><details class="honorar__herleitung" open=""><summary><span>طريقة الاشتقاق</span></summary><ol><li>التكاليف المحتسبة: ‏2,000,000&nbsp;€ (من إدخالكم).</li><li>جدول الأتعاب المادة 35 الفقرة 1، الفئة III: عند ‏1,500,000&nbsp;€ من التكاليف المحتسبة ‏165,911&nbsp;€ – ‏206,923&nbsp;€، وعند ‏2,000,000&nbsp;€ ‏214,108&nbsp;€ – ‏267,034&nbsp;€.</li><li>استيفاء خطي بين سطري الجدول (المادة 13 الفقرة 1): النسبة 1.000 ← المعدل الأساسي ‏214,108.00&nbsp;€، والمعدل الأعلى ‏267,034.00&nbsp;€.</li><li>أتعاب جميع المراحل = المعدل الأساسي + 0 % × (المعدل الأعلى − المعدل الأساسي) = ‏214,108.00&nbsp;€.</li><li>لكل مرحلة: الأتعاب × الحصة وفق المادة 34 الفقرة 3 (المباني)، مقرَّبة إلى السنت؛ ثم مجموع المراحل المختارة.</li></ol></details></div>
         <p class="honorar__fuss">تقدير غير مُلزِم. لائحة HOAI 2021، جدول الأتعاب المادة 35 الفقرة 1 (المباني والتصميم الداخلي) وحصص مراحل الخدمة المادة 34 الفقرة 3؛ جرى التحقق من الجدول في 27.09.2026، وحالة هذه الصفحة 12.10.2026. صافٍ، دون علاوة الترميم والمصاريف الجانبية والخدمات الخاصة وضريبة القيمة المضافة. تحت 25.000 يورو وفوق 25 مليون يورو من التكاليف المحتسبة تكون الأتعاب بالاتفاق الحر.</p>
+        </details>
       </div>
       <p class="fussnote" data-persona="entwickler planer">جميع الأسعار صافية بدون ضريبة القيمة المضافة. التسعير يستند إلى التوصيات الألمانية لأتعاب إدارة النمذجة (AHO/DVP: عادةً 20–25 ٪ من أتعاب إدارة المشروع). العرض النهائي يُقدَّم بعد حديث قصير عن حجم المشروع ونماذج التخصصات.</p>
     </div>

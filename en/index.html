@@ -239,6 +239,8 @@ html.perspektive-wechsel main>:not(#perspektive),html.perspektive-wechsel .persp
 .beleg__links{display:flex;gap:.6rem;flex-wrap:wrap}
 
 /* --- HOAI fee calculator (93-08) ------------------------------------------ */
+.honorar{padding:1rem 1.2rem}.honorar h3{font-size:.95rem}.honorar .finder__unter{font-size:.84rem;margin-bottom:.6rem}
+.honorar__mehr>summary{cursor:pointer;color:var(--accent);font-size:.88rem;min-height:2.75rem;display:list-item;line-height:2.75rem}
 .honorar__felder{display:grid;gap:1.1rem}
 #h-satz{accent-color:var(--accent);padding:0;min-height:0}
 @media(min-width:60rem){.honorar__felder{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem 1.6rem}
@@ -996,7 +998,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
         <div>
           <h2>Your building project, <em>planned with certainty</em>.</h2>
           <p class="perspektive__text">I accompany new builds, conversions and refurbishments from the first idea to handover — as a registered architect with a master's degree in climate-responsive design from TU Munich. Design, permit and energy balance are thought through together from the start, so your house looks good, feels good and uses little energy.</p>
-          <p class="perspektive__hinweis">Fees follow the German fee schedule (HOAI) transparently or, for a single-family house, a fixed price per planning package. You can work out both yourself — no sign-up.</p>
+          <p class="perspektive__hinweis">For a single-family house there is a fixed price per planning package, otherwise a written offer in advance. A HOAI calculator for comparison is further down.</p>
           <div class="perspektive__tun"><a class="btn" href="#kontakt" data-herkunft="Bauherren" data-art="Planung (LPH 1–9)">Book a first meeting about your project</a>
             <a class="btn btn--geist" href="/planungspakete/" hreflang="de">Fixed-price planning packages (in German)</a>
             <a class="btn btn--geist" href="anfrage/">Single-family house questionnaire</a></div>
@@ -1338,8 +1340,9 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
            no total fee and would be read as one). -->
       <div class="kopfzeile" data-persona="bauherren">
         <p class="auge">Fees</p>
-        <h2>Transparent, <em>under the HOAI</em>.</h2>
-        <p class="unter">Your architect's fee follows the German fee scale (HOAI 2021): the eligible costs, the fee zone and the commissioned work stages. Work out the estimate here yourself — the binding offer follows after the first meeting.</p>
+        <h2>Big plans. <em>Small price.</em></h2>
+        <p class="unter">For a single-family house you choose fixed-price planning packages. For any other project you receive a written offer after the first meeting.</p>
+        <div style="margin-top:1.2rem"><a class="btn btn--klein" href="/planungspakete/" hreflang="de">Fixed-price planning packages (in German)</a></div>
       </div>
       <div class="kopfzeile" data-persona="entwickler planer">
         <p class="auge">BIM service packages</p>
@@ -1433,8 +1436,10 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
            no request — nothing leaves the device. Own classes (honorar__…),
            because the package finder binds every .finder__wahl on the page. -->
       <div class="finder honorar" id="honorarrechner" data-persona="bauherren entwickler">
-        <h3>What does the design cost under the HOAI?</h3>
-        <p class="finder__unter">An estimate from the fee table of the German HOAI 2021 (fee scale for architects and engineers) — no sign-up, calculated in your browser; nothing leaves your device. Every figure comes with its derivation.</p>
+        <h3>For comparison: fee under the HOAI</h3>
+        <p class="finder__unter">Many practices use the HOAI fee table as orientation. It has not been binding since 2021, and other providers may charge more or less. It is not my price but a reference value.</p>
+        <details class="honorar__mehr">
+        <summary><span>Calculate the HOAI reference value</span></summary>
         <div class="honorar__felder">
           <fieldset class="finder__frage honorar__frage">
             <legend><span>Service profile</span></legend>
@@ -1488,6 +1493,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
         </div>
         <div class="honorar__ergebnis" id="h-ergebnis" data-nicht-uebersetzen="" aria-live="polite"><div><p class="finder__auge">Fee for the selected stages (100 %)</p><p class="honorar__summe">€214,108</p><p class="honorar__klein">Range base rate to upper rate: €214,108 – €267,034</p></div><div class="honorar__tabelle-rahmen"><table class="honorar__tabelle"><thead><tr><th>Work stage</th><th>Share</th><th>Base rate</th><th>upper rate</th><th>selected</th></tr></thead><tbody><tr><td>1 · Establishing the basis</td><td>2 %</td><td>€4,282.16</td><td>€5,340.68</td><td>€4,282.16</td></tr><tr><td>2 · Preliminary design</td><td>7 %</td><td>€14,987.56</td><td>€18,692.38</td><td>€14,987.56</td></tr><tr><td>3 · Design</td><td>15 %</td><td>€32,116.20</td><td>€40,055.10</td><td>€32,116.20</td></tr><tr><td>4 · Planning approval</td><td>3 %</td><td>€6,423.24</td><td>€8,011.02</td><td>€6,423.24</td></tr><tr><td>5 · Detailed design</td><td>25 %</td><td>€53,527.00</td><td>€66,758.50</td><td>€53,527.00</td></tr><tr><td>6 · Preparing the award</td><td>10 %</td><td>€21,410.80</td><td>€26,703.40</td><td>€21,410.80</td></tr><tr><td>7 · Assisting with the award</td><td>4 %</td><td>€8,564.32</td><td>€10,681.36</td><td>€8,564.32</td></tr><tr><td>8 · Site supervision and documentation</td><td>32 %</td><td>€68,514.56</td><td>€85,450.88</td><td>€68,514.56</td></tr><tr><td>9 · Post-completion services</td><td>2 %</td><td>€4,282.16</td><td>€5,340.68</td><td>€4,282.16</td></tr></tbody><tfoot><tr><td>Total</td><td>100 %</td><td>€214,108.00</td><td>€267,034.00</td><td>€214,108.00</td></tr></tfoot></table></div><details class="honorar__herleitung" open=""><summary><span>Derivation</span></summary><ol><li>Chargeable costs: €2,000,000 (your input).</li><li>Fee table § 35 (1), fee zone III: at €1,500,000 chargeable costs €165,911 – €206,923, at €2,000,000 €214,108 – €267,034.</li><li>Linear interpolation between the two table rows (§ 13 (1)): share 1.000 → base rate €214,108.00, upper rate €267,034.00.</li><li>Fee for all work stages = base rate + 0 % × (upper rate − base rate) = €214,108.00.</li><li>Per work stage: fee × share under § 34 (3) (Buildings), rounded to the cent; total of the selected stages.</li></ol></details></div>
         <p class="honorar__fuss">Non-binding estimate. HOAI 2021, fee table § 35 (1) (buildings and interiors) and work-stage shares § 34 (3); table checked on 27 Sep 2026, page as of 12 Oct 2026. Net, without refurbishment surcharge, incidental costs, special services and VAT. Below €25,000 and above €25 m chargeable costs the fee is freely negotiable.</p>
+        </details>
       </div>
       <p class="fussnote" data-persona="entwickler planer">All prices are net, excluding statutory VAT. Pricing follows the German fee recommendations for BIM management (AHO/DVP: typically 20–25 % of the project management fee). A firm quotation follows a short conversation about project size and discipline models.</p>
     </div>
