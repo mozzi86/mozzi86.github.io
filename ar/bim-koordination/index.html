@@ -76,6 +76,7 @@ html[data-ansicht="planer"] [data-persona]:not([data-persona~="planer"]){display
 html[data-ansicht="bauherren"] .gitter--2:has(> [data-persona]:not([data-persona~="bauherren"])) > [data-persona~="bauherren"]{grid-column:1/-1}
 html[data-ansicht="entwickler"] .gitter--2:has(> [data-persona]:not([data-persona~="entwickler"])) > [data-persona~="entwickler"]{grid-column:1/-1}
 #karte-entwickler{grid-column:1/-1}
+.stufen{margin-top:1.6rem}.stufen li{align-content:start}@media(min-width:52rem){.stufen{grid-template-columns:repeat(3,1fr)}}
 html[data-ansicht="entwickler"] #karte-entwickler{order:-1}
 html[data-ansicht="planer"] .gitter--2:has(> [data-persona]:not([data-persona~="planer"])) > [data-persona~="planer"]{grid-column:1/-1}
 @keyframes perspektiveEin{from{opacity:0}to{opacity:1}}
@@ -856,8 +857,14 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
             <li>المرحلة 1: توضيح الأسس والمتطلبات</li>
             <li>المرحلة 2: تصميم أولي مع بدائل وتقدير تكاليف وفق DIN 276</li>
             <li>المرحلة 3: التصميم مع حساب التكاليف وفق DIN 276</li>
-            <li>أتعاب المراحل 1–3 بحسب حجم المشروع والجهد</li>
+            <li>أتعاب المراحل 1–3 بحسب حجم المشروع وفئة المبنى والجهد</li>
           </ul>
+          <ul class="perspektive__werte stufen">
+            <li><b>المستوى 1</b><span>فئة المبنى من 1 إلى 3، سكني فقط</span></li>
+            <li><b>المستوى 2</b><span>فئة المبنى 4 أو 5، أو سكن مع استخدام تجاري: فحص أوسع للحماية من الحريق ومسارات النجاة ومواقف السيارات</span></li>
+            <li><b>المستوى 3</b><span>استخدام تجاري بأكثر من 1000 م² في طابق واحد أو مبنى خاص (Sonderbau): نطاق وعرض خاصان</span></li>
+          </ul>
+          <p style="margin-top:.8rem">تصف المستويات حجم العمل لدي. أما كون المشروع مبنى خاصاً (Sonderbau) من الناحية القانونية فيُفحص ضمن دراسة الجدوى.</p>
           <div class="karte__fuss"><a class="btn btn--klein" href="#kontakt" data-herkunft="Projektentwickler" data-art="Planung (LPH 1–9)">اطلب دراسة جدوى</a></div>
         </article>
       </div>

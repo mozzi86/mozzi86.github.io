@@ -76,6 +76,7 @@ html[data-ansicht="planer"] [data-persona]:not([data-persona~="planer"]){display
 html[data-ansicht="bauherren"] .gitter--2:has(> [data-persona]:not([data-persona~="bauherren"])) > [data-persona~="bauherren"]{grid-column:1/-1}
 html[data-ansicht="entwickler"] .gitter--2:has(> [data-persona]:not([data-persona~="entwickler"])) > [data-persona~="entwickler"]{grid-column:1/-1}
 #karte-entwickler{grid-column:1/-1}
+.stufen{margin-top:1.6rem}.stufen li{align-content:start}@media(min-width:52rem){.stufen{grid-template-columns:repeat(3,1fr)}}
 html[data-ansicht="entwickler"] #karte-entwickler{order:-1}
 html[data-ansicht="planer"] .gitter--2:has(> [data-persona]:not([data-persona~="planer"])) > [data-persona~="planer"]{grid-column:1/-1}
 @keyframes perspektiveEin{from{opacity:0}to{opacity:1}}
@@ -856,8 +857,14 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
             <li>Stage 1: clarify the basics and the brief</li>
             <li>Stage 2: preliminary design with options and a cost estimate to DIN 276</li>
             <li>Stage 3: design development with a cost calculation to DIN 276</li>
-            <li>Fee for stages 1–3 by project size and effort</li>
+            <li>Fee for stages 1–3 by project size, building class and effort</li>
           </ul>
+          <ul class="perspektive__werte stufen">
+            <li><b>Level 1</b><span>building class 1 to 3, residential only</span></li>
+            <li><b>Level 2</b><span>building class 4 or 5, or housing with commercial use: more fire safety, escape routes and parking to check</span></li>
+            <li><b>Level 3</b><span>commercial use of more than 1,000 m² on one storey, or a special building (Sonderbau): individual scope and offer</span></li>
+          </ul>
+          <p style="margin-top:.8rem">The levels describe my workload. Whether a project is legally a special building (Sonderbau) is checked in the feasibility study.</p>
           <div class="karte__fuss"><a class="btn btn--klein" href="#kontakt" data-herkunft="Projektentwickler" data-art="Planung (LPH 1–9)">Request a feasibility study</a></div>
         </article>
       </div>

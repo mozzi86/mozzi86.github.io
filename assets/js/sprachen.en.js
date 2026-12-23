@@ -773,8 +773,8 @@
     '<b>No. 192.197</b><span>Bavarian Chamber of Architects</span>',
   'Für Projektentwickler und Bauträger zählt, was sich auf einem Grundstück realisieren lässt. Ich übernehme die frühen Leistungsphasen: Grundlagenermittlung, Vorplanung und Entwurf (LPH 1–3), mit einer Kostenstruktur nach DIN 276. Den Einstieg macht eine Machbarkeitsstudie.':
     'For developers and builders, what counts is what can be built on a site. I take on the early work stages: basic evaluation, preliminary design and design development (stages 1–3), with a cost structure under DIN 276. A feasibility study is the starting point.',
-  'Die Machbarkeitsstudie hat einen Festpreis nach Projektgröße, weil größere Projekte mehr Zeit brauchen. Sie erhalten ihn schriftlich, bevor ich anfange. BIM-Koordination gibt es auf Wunsch dazu.':
-    'The feasibility study has a fixed price by project size, because larger projects take more time. You receive it in writing before I start. BIM coordination can be added on request.',
+  'Die Machbarkeitsstudie hat einen Festpreis nach Projektgröße, Gebäudeklasse und Nutzung, weil größere Projekte mehr Zeit brauchen. Sie erhalten ihn schriftlich, bevor ich anfange. BIM-Koordination gibt es auf Wunsch dazu.':
+    'The feasibility study has a fixed price by project size, building class and use, because larger projects take more time. You receive it in writing before I start. BIM coordination can be added on request.',
   'Machbarkeitsstudie anfragen':
     'Request a feasibility study',
   '<b>LPH 1–3</b><span>Grundlagen, Vorplanung und Entwurf aus einer Hand</span>':
@@ -799,8 +799,16 @@
     'Stage 2: preliminary design with options and a cost estimate to DIN 276',
   'LPH 3: Entwurf mit Kostenberechnung nach DIN 276':
     'Stage 3: design development with a cost calculation to DIN 276',
-  'Honorar für LPH 1–3 nach Projektgröße und Aufwand':
-    'Fee for stages 1–3 by project size and effort',
+  '<b>Stufe 1</b><span>Gebäudeklasse 1 bis 3, reine Wohnnutzung</span>':
+    '<b>Level 1</b><span>building class 1 to 3, residential only</span>',
+  '<b>Stufe 2</b><span>Gebäudeklasse 4 oder 5, oder Wohnen mit Gewerbe: mehr Brandschutz, Rettungswege und Stellplätze zu prüfen</span>':
+    '<b>Level 2</b><span>building class 4 or 5, or housing with commercial use: more fire safety, escape routes and parking to check</span>',
+  '<b>Stufe 3</b><span>Gewerbe mit mehr als 1.000 m² auf einem Geschoss oder Sonderbau: eigener Umfang, eigenes Angebot</span>':
+    '<b>Level 3</b><span>commercial use of more than 1,000 m² on one storey, or a special building (Sonderbau): individual scope and offer</span>',
+  'Die Stufen beschreiben meinen Aufwand. Ob baurechtlich ein Sonderbau vorliegt, prüfe ich in der Machbarkeitsstudie.':
+    'The levels describe my workload. Whether a project is legally a special building (Sonderbau) is checked in the feasibility study.',
+  'Honorar für LPH 1–3 nach Projektgröße, Gebäudeklasse und Aufwand':
+    'Fee for stages 1–3 by project size, building class and effort',
   'Kosten und Termine sichern, <em>bevor gebaut wird</em>.':
     'Secure cost and schedule <em>before construction starts</em>.',
   'Für Projektentwickler und Bauträger zählt, was sich realisieren lässt. Ich prüfe die Machbarkeit, plane die Ausführung (LPH 5) und führe das BIM-Management über alle Fachplaner — mit einer Kostenstruktur nach DIN 276 und Modellen, die vor Baubeginn auf Kollisionen geprüft sind.':

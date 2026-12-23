@@ -776,8 +776,8 @@
     '<b>رقم 192.197</b><span>غرفة المهندسين المعماريين في بافاريا</span>',
   'Für Projektentwickler und Bauträger zählt, was sich auf einem Grundstück realisieren lässt. Ich übernehme die frühen Leistungsphasen: Grundlagenermittlung, Vorplanung und Entwurf (LPH 1–3), mit einer Kostenstruktur nach DIN 276. Den Einstieg macht eine Machbarkeitsstudie.':
     'لمطوّري المشاريع وشركات البناء، المهم هو ما يمكن بناؤه على الأرض. أتولى المراحل المبكرة: دراسة الأسس والتصميم الأولي والتصميم (المراحل 1–3)، بهيكل تكاليف وفق DIN 276. وتبدأ الخدمة بدراسة جدوى.',
-  'Die Machbarkeitsstudie hat einen Festpreis nach Projektgröße, weil größere Projekte mehr Zeit brauchen. Sie erhalten ihn schriftlich, bevor ich anfange. BIM-Koordination gibt es auf Wunsch dazu.':
-    'لدراسة الجدوى سعر ثابت بحسب حجم المشروع، لأن المشاريع الأكبر تحتاج وقتاً أطول. تحصلون عليه كتابياً قبل أن أبدأ. ويمكن إضافة تنسيق BIM عند الطلب.',
+  'Die Machbarkeitsstudie hat einen Festpreis nach Projektgröße, Gebäudeklasse und Nutzung, weil größere Projekte mehr Zeit brauchen. Sie erhalten ihn schriftlich, bevor ich anfange. BIM-Koordination gibt es auf Wunsch dazu.':
+    'لدراسة الجدوى سعر ثابت بحسب حجم المشروع وفئة المبنى والاستخدام، لأن المشاريع الأكبر تحتاج وقتاً أطول. تحصلون عليه كتابياً قبل أن أبدأ. ويمكن إضافة تنسيق BIM عند الطلب.',
   'Machbarkeitsstudie anfragen':
     'اطلب دراسة جدوى',
   '<b>LPH 1–3</b><span>Grundlagen, Vorplanung und Entwurf aus einer Hand</span>':
@@ -802,8 +802,16 @@
     'المرحلة 2: تصميم أولي مع بدائل وتقدير تكاليف وفق DIN 276',
   'LPH 3: Entwurf mit Kostenberechnung nach DIN 276':
     'المرحلة 3: التصميم مع حساب التكاليف وفق DIN 276',
-  'Honorar für LPH 1–3 nach Projektgröße und Aufwand':
-    'أتعاب المراحل 1–3 بحسب حجم المشروع والجهد',
+  '<b>Stufe 1</b><span>Gebäudeklasse 1 bis 3, reine Wohnnutzung</span>':
+    '<b>المستوى 1</b><span>فئة المبنى من 1 إلى 3، سكني فقط</span>',
+  '<b>Stufe 2</b><span>Gebäudeklasse 4 oder 5, oder Wohnen mit Gewerbe: mehr Brandschutz, Rettungswege und Stellplätze zu prüfen</span>':
+    '<b>المستوى 2</b><span>فئة المبنى 4 أو 5، أو سكن مع استخدام تجاري: فحص أوسع للحماية من الحريق ومسارات النجاة ومواقف السيارات</span>',
+  '<b>Stufe 3</b><span>Gewerbe mit mehr als 1.000 m² auf einem Geschoss oder Sonderbau: eigener Umfang, eigenes Angebot</span>':
+    '<b>المستوى 3</b><span>استخدام تجاري بأكثر من 1000 م² في طابق واحد أو مبنى خاص (Sonderbau): نطاق وعرض خاصان</span>',
+  'Die Stufen beschreiben meinen Aufwand. Ob baurechtlich ein Sonderbau vorliegt, prüfe ich in der Machbarkeitsstudie.':
+    'تصف المستويات حجم العمل لدي. أما كون المشروع مبنى خاصاً (Sonderbau) من الناحية القانونية فيُفحص ضمن دراسة الجدوى.',
+  'Honorar für LPH 1–3 nach Projektgröße, Gebäudeklasse und Aufwand':
+    'أتعاب المراحل 1–3 بحسب حجم المشروع وفئة المبنى والجهد',
   'Kosten und Termine sichern, <em>bevor gebaut wird</em>.':
     'ضمان التكلفة والمواعيد <em>قبل بدء البناء</em>.',
   'Für Projektentwickler und Bauträger zählt, was sich realisieren lässt. Ich prüfe die Machbarkeit, plane die Ausführung (LPH 5) und führe das BIM-Management über alle Fachplaner — mit einer Kostenstruktur nach DIN 276 und Modellen, die vor Baubeginn auf Kollisionen geprüft sind.':
