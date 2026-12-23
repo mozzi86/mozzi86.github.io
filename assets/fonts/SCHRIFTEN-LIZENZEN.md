@@ -9,6 +9,7 @@ des Abmahnrisikos bei Einbindung entfernter Font-Server.
 | Montserrat | 300, 400, 600, 700 | SIL Open Font License 1.1 | Fontsource |
 | Space Grotesk | 500, 700 | SIL Open Font License 1.1 | Fontsource (`@fontsource/space-grotesk`) |
 | IBM Plex Mono | 400, 600 | SIL Open Font License 1.1 | Fontsource (`@fontsource/ibm-plex-mono`) |
+| Inter | variabel (nur /planungspakete/) | SIL Open Font License 1.1 | Fontsource (`@fontsource-variable/inter`) |
 | IBM Plex Sans Arabic | 400, 600, 700 | SIL Open Font License 1.1 | Fontsource (`@fontsource/ibm-plex-sans-arabic`) |
 
 Die SIL OFL 1.1 erlaubt Weitergabe und Einbettung, auch kommerziell. Bedingungen:

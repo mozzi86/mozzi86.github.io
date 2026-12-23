@@ -757,8 +757,12 @@
     'Your building project, <em>planned with certainty</em>.',
   'Ich begleite Neubau, Umbau und Sanierung von der ersten Idee bis zur Übergabe — als eingetragener Architekt und mit einem Master in klimaoptimiertem Bauen der TU München. Gestaltung, Genehmigung und Energiebilanz denke ich von Anfang an zusammen, damit Ihr Haus gut aussieht, sich gut anfühlt und wenig verbraucht.':
     'I accompany new builds, conversions and refurbishments from the first idea to handover — as a registered architect with a master\'s degree in climate-responsive design from TU Munich. Design, permit and energy balance are thought through together from the start, so your house looks good, feels good and uses little energy.',
-  'Abgerechnet wird transparent nach der Honorarordnung (HOAI). Den Überschlag rechnen Sie weiter unten selbst — ohne Anmeldung.':
-    'Fees are charged transparently under the German fee scale (HOAI). You can work out the estimate yourself further down — no sign-up.',
+  'Abgerechnet wird transparent nach der Honorarordnung (HOAI) oder, beim Einfamilienhaus, zum Festpreis je Planungspaket. Beides rechnen Sie selbst — ohne Anmeldung.':
+    'Fees follow the German fee schedule (HOAI) transparently or, for a single-family house, a fixed price per planning package. You can work out both yourself — no sign-up.',
+  'Planungspakete zum Festpreis':
+    'Fixed-price planning packages (in German)',
+  '<a href="/planungspakete/" hreflang="de">Einfamilienhaus: Planungspakete zum Festpreis wählen →</a>':
+    '<a href="/planungspakete/" hreflang="de">Single-family house: choose fixed-price planning packages (in German) →</a>',
   'Erstgespräch zum Bauvorhaben vereinbaren':
     'Book a first meeting about your project',
   '<b>LPH 1–9</b><span>alle Leistungsphasen der HOAI — Entwurf, Genehmigung, Ausführung, Bauüberwachung</span>':

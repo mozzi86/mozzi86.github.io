@@ -135,6 +135,15 @@ export const SEITEN = [
 ];
 
 /**
+ * Standalone pages with their own hand-written index.html, German only. The
+ * generators do not touch them; they are only listed in the sitemap.
+ * @type {{ordner:string, prioritaet:number}[]}
+ */
+export const EIGENE_SEITEN = [
+  { ordner: 'planungspakete', prioritaet: 0.9 },
+];
+
+/**
  * Public URL of a page in a language.
  * @param {Seite} seite
  * @param {string} code  'de' | 'en' | 'ar'

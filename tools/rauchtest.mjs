@@ -451,7 +451,7 @@ try {
   }
 
   console.log('\nThemenseiten (69-10): 4 Seiten × 3 Sprachen');
-  const { SEITEN, SPRACHEN: SPR, adresse } = await import('./seiten.mjs');
+  const { SEITEN, EIGENE_SEITEN, SPRACHEN: SPR, adresse } = await import('./seiten.mjs');
   const titel = new Map();
   for (const sd of SEITEN) for (const sp of SPR) {
     const pfad = (sp.code === 'de' ? '' : sp.code + '/') + (sd.ordner ? sd.ordner + '/' : '');
@@ -501,7 +501,7 @@ try {
     ok(veraltet.length === 0, 'Themenseiten aktuell (Skript + Stil = Startseite)' + (veraltet.length ? ' — neu erzeugen: ' + veraltet.join(', ') : ''));
   }
   const sitemap = fs.readFileSync(path.join(WURZEL, 'sitemap.xml'), 'utf8');
-  ok((sitemap.match(/<url>/g) || []).length === SEITEN.length * SPR.length && !/demo/.test(sitemap),
+  ok((sitemap.match(/<url>/g) || []).length === SEITEN.length * SPR.length + EIGENE_SEITEN.length && !/demo/.test(sitemap),
     `sitemap.xml: ${(sitemap.match(/<url>/g) || []).length} Adressen, kein /demo/`);
   // Content guard rails of the topic pages II (69-33, D-HR-16/17).
   {

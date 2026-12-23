@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planungspakete zum Festpreis fürs Einfamilienhaus — BIT-ATELIER</title>
+<!-- Standalone German page for private clients (own design, not generated).
+     Listed in tools/seiten.mjs (EIGENE_SEITEN) for the sitemap. Module prices: array M below. -->
+<meta name="description" content="Architektenleistungen fürs Einfamilienhaus zum Festpreis: Module von Vorentwurf bis Angebotsprüfung wählen, Preis inkl. USt sofort sehen und unverbindlich anfragen. Architekt in Nürnberg.">
+<link rel="canonical" href="https://bit-atelier.de/planungspakete/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://bit-atelier.de/planungspakete/">
+<meta property="og:title" content="Planungspakete zum Festpreis fürs Einfamilienhaus — BIT-ATELIER">
+<meta property="og:description" content="Architektenleistungen fürs Einfamilienhaus zum Festpreis: Module von Vorentwurf bis Angebotsprüfung wählen, Preis inkl. USt sofort sehen und unverbindlich anfragen. Architekt in Nürnberg.">
+<meta property="og:image" content="https://bit-atelier.de/assets/img/og-bit-atelier.png">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/favicon-180.png">
+<style>
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-variable-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* BIT-Atelier tokens: Inter, black/white/greys, "abbruch" yellow and "neubau" red from the plan colours */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#000,#fff);--soft:light-dark(#555,#b8b8b8);--line:light-dark(#d9d9d9,#3a3a3c);--fill:light-dark(#f5f5f5,#1c1c1e);--yel:#f2c230;--red:light-dark(#c93a32,#f0766e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1200px;margin:auto}
+h1,h2{font-weight:700;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(33px,4.4vw,52px)}h2{font-size:clamp(26px,3.2vw,38px)}h3{font-size:17px;margin:0 0 4px}
+p{margin:0;max-width:66ch}a{color:inherit}.n{white-space:nowrap;font-variant-numeric:tabular-nums}.soft{color:var(--soft)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid #2f6fb3;outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--yel);color:#000;padding-top:0}
+nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px 0 22px;font-size:15px}nav a{text-decoration:none;font-weight:500;padding:8px 0}nav b{margin-right:auto;display:flex;align-items:center;gap:10px;font-size:17px}nav i{font:700 14px/1 Inter,sans-serif;border:3px solid #000;border-radius:7px;padding:9px 6px}
+.cfg{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:stretch}
+.left{display:flex;flex-direction:column}.left p{font-size:18px;margin-top:14px;max-width:44ch}
+#haus{width:100%;height:auto;margin-block:auto;display:block;padding-top:18px}#haus *{transition:fill .3s}
+#haus .p>*{stroke:#000;stroke-width:1.6;stroke-linejoin:round}#haus .p:not(.on)>*{fill:none!important;stroke-dasharray:5 5;stroke-opacity:.5}
+.left small{font-size:14px;margin-top:8px}
+.panel{background:var(--bg);color:var(--ink);border-radius:16px;padding:clamp(16px,2vw,26px)}
+.pre{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pre button{text-align:left;border:1px solid var(--line);border-radius:12px;background:none;padding:10px 12px;line-height:1.3}.pre b,.pre span{display:block}.pre span{font-size:14px;color:var(--soft)}
+.pre [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.pre [aria-pressed=true] span{color:inherit}
+.mod{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:0 12px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;line-height:1.35;align-items:start}
+.mod input{width:22px;height:22px;margin:0;accent-color:var(--red)}.mod small{display:block;font-size:14px;color:var(--soft)}.mod .n{font-weight:500}
+#mods{margin-top:10px}.std{cursor:default;align-items:center}.step{display:flex;align-items:center;gap:4px}.step button{width:44px;border:1px solid var(--line);border-radius:10px;background:none;font-size:20px}.step output{min-width:3.2em;text-align:center;font-weight:700}
+.sum{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:16px}.sum strong{display:block;font-size:clamp(32px,3.6vw,42px);line-height:1.1;letter-spacing:-.03em;color:var(--red)}.sum small{font-size:14px;color:var(--soft);display:block}
+@media(max-width:860px){.cfg{grid-template-columns:minmax(0,1fr)}nav .h{display:none}}
+</style>
+<header class="band hero"><div class="wrap">
+<nav><b><a href="/" style="display:flex;align-items:center;gap:10px;font-weight:700"><i>BIT</i>BIT-Atelier</a></b><a class="h" href="#vergleich">Vergleich</a><a class="h" href="#ablauf">Ablauf</a><a class="h" id="nref" href="#projekte" hidden>Projekte</a><a class="h" href="#fragen">Gut zu wissen</a><a href="#anfrage">Anfrage</a></nav>
+<div class="cfg">
+<div class="left">
+<h1>Ihr Architekt zum kleinen Festpreis</h1>
+<p>Wählen Sie, was Sie brauchen. Den Preis sehen Sie sofort, die Anfrage ist kostenlos und unverbindlich.</p>
+<svg id="haus" viewBox="0 0 640 372" role="img" aria-label="Zeichnung eines Einfamilienhauses, die mit jedem gewählten Modul vollständiger wird">
+<g class="p" data-m="M8"><circle cx="556" cy="62" r="34" fill="#fff"/><path d="M566 330v-62h10v62z" fill="#8a857c"/><circle cx="571" cy="232" r="46" fill="#afbfaa"/><path d="M20 330v-40h7v40z" fill="#8a857c"/><circle cx="23.500" cy="268" r="30" fill="#afbfaa"/></g>
+<g class="p" data-m="M6"><path d="M44 28h58l14 14v74H44z" fill="#fff"/><path d="M102 28v14h14M56 56h46M56 70h46M56 84h46M56 98h28" fill="none"/></g>
+<g class="p" data-m="M7"><path d="M146 58h20v58h-20z" fill="#fff"/><path d="M172 38h20v78h-20z" fill="#fff"/><path d="M198 76h20v40h-20z" fill="#d6453d"/></g>
+<g class="p" data-m="M1"><path d="M0 330h640v42H0z" fill="#c9d3c4"/><path d="M340 330h48l14 42h-76z" fill="#d9d9d9"/><path d="M210 168h226v162H210z" fill="#fff"/><path d="M436 168l66-22v162l-66 22z" fill="#e6e6e6"/></g>
+<g class="p" data-m="M3"><path d="M74 236h126v12H74z" fill="#d6453d"/><path d="M80 248h7v82h-7zM186 248h7v82h-7z" fill="#fff"/><path d="M98 322c0-14 4-20 14-22l10-18h32l12 18c10 2 12 8 12 22z" fill="#c5d1db"/><circle cx="116" cy="322" r="9" fill="#333"/><circle cx="160" cy="322" r="9" fill="#333"/></g>
+<g class="p" data-m="M2"><path d="M198 154h250v16H198z" fill="#fff"/><path d="M198 154l66-22h250l-66 22zM448 154l66-22v16l-66 22z" fill="#d6d6d6"/><path d="M228 188h50v42h-50zM298 188h50v42h-50zM368 188h50v42h-50zM228 262h92v68h-92zM454 190l30-10v40l-30 10zM454 262l30-10v44l-30 10z" fill="#c5d1db"/><path d="M344 262h38v68h-38z" fill="#d6453d"/><path d="M274 262v68M253 188v42M323 188v42M393 188v42M210 246h226l66-22M210 350h226M210 344v12M436 344v12M344 344v12" fill="none"/></g>
+</svg>
+<small>Gestrichelt ist, was Sie noch nicht gewählt haben.</small>
+</div>
+<div class="panel">
+<div class="pre" id="pre"></div><div id="mods"></div>
+<div class="mod std"><span></span><span>Termine und Beratung<small>vor Ort oder online, mit Protokoll, <span class="n">113,05 €/h</span></small></span><span class="step"><button id="minus" aria-label="Eine Stunde weniger">−</button><output id="hrs"></output><button id="plus" aria-label="Eine Stunde mehr">+</button></span></div>
+<div class="sum"><div aria-live="polite"><strong class="n" id="tot"></strong><small id="net"></small></div><a class="btn" href="#anfrage">Unverbindlich anfragen</a></div>
+</div></div></div></header>
+
+<style>
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,4vw,60px);margin-bottom:0}.cmp p{margin-top:14px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.seg button{border:1px solid var(--line);border-radius:999px;background:none;padding:6px 16px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.bar{margin-bottom:18px}.bar div{display:flex;justify-content:space-between;gap:12px;align-items:end}.bar b{font-size:26px;letter-spacing:-.02em}.bar i{display:block;height:46px;border-radius:4px;background:var(--line);margin-top:4px;transition:width .4s}.bar.w i{background:var(--yel)}
+@media(max-width:760px){.cmp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="vergleich"><div class="wrap cmp">
+<div><h2>Bis zum Entwurf: HOAI und BIT-Atelier</h2><p>Die HOAI ist die Honorarordnung für Architekten. Ihre Werte sind seit 2021 nicht mehr bindend, dienen aber weiter als Orientierung.</p>
+<p class="soft">Gerechnet: Leistungsphasen 1 bis 3 (24 %), Honorarzone III, Basissatz, plus 19 % USt. Der Umfang ist nicht ganz gleich: Unser Paket enthält eine Kostenschätzung statt der Kostenberechnung und eine feste Zahl an Änderungsrunden.</p></div>
+<div><p style="margin:0 0 8px;font-weight:500">Anrechenbare Baukosten, netto</p><div class="seg" id="seg"></div>
+<div class="bar"><div><span>HOAI-Basissatz, bis zum Entwurf</span><b class="n" id="hv"></b></div><i id="hb"></i></div>
+<div class="bar w"><div><span>BIT-Atelier, Vorentwurf und Entwurf</span><b class="n" id="bv"></b></div><i id="bb"></i></div>
+<p id="diff" style="font-size:18px;font-weight:700"></p></div>
+</div></section>
+
+<style>
+.dark{background:#000;color:#fff}.dark ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.dark li{border-top:6px solid var(--yel);padding-top:14px}.dark li p{color:#d0d0d0}
+@media(max-width:860px){.dark ol{grid-template-columns:1fr 1fr}}@media(max-width:480px){.dark ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dark" id="ablauf"><div class="wrap"><h2>Gearbeitet wird erst nach Ihrem Ja</h2>
+<ol><li><h3>Anfragen</h3><p>Sie schicken Ihre Auswahl. Das kostet nichts und verpflichtet zu nichts.</p></li>
+<li><h3>Preis bestätigen</h3><p>Sie bekommen Umfang und Festpreis schriftlich.</p></li>
+<li><h3>Beauftragen</h3><p>Eine Mail genügt. 50 % sind bei Auftrag fällig.</p></li>
+<li><h3>Pläne erhalten</h3><p>Der Rest folgt bei Übergabe, zahlbar in 14 Tagen.</p></li></ol></div></section>
+
+<style>
+.ref{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:28px}.ref figure{margin:0}.ref img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;margin-bottom:12px}.ref p{color:var(--soft)}
+</style>
+<!-- Stays hidden until REF in the script has entries -->
+<section class="band" id="projekte" hidden><div class="wrap"><h2>Ausgewählte Projekte</h2><div class="ref" id="ref"></div></div></section>
+
+<style>
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 40px;margin-top:28px}.qa p{color:var(--soft)}
+</style>
+<section class="band" id="fragen"><div class="wrap"><h2>Gut zu wissen</h2><div class="qa">
+<div><h3>Was ist, wenn ich etwas ändern will?</h3><p>Im Vorentwurf ist eine Änderungsrunde enthalten, im Entwurf sind es zwei. Jede weitere bekommt vorher einen Preis.</p></div>
+<div><h3>Kosten Rückfragen extra?</h3><p>Kurze Rückfragen bis 15 Minuten sind frei. Termine kosten 113,05 € je Stunde, Fahrzeit die Hälfte.</p></div>
+<div><h3>Muss ich alles nehmen?</h3><p>Nein. Sie beauftragen Modul für Modul und können nach jedem aufhören.</p></div>
+<div><h3>Was kostet der Bauantrag?</h3><p>Das hängt von Haus und Grundstück ab. Sie erhalten dafür ein eigenes Angebot.</p></div>
+<div><h3>Wie genau ist die Kostenschätzung?</h3><p>Auf etwa ± 20 bis 30 %. Verbindliche Baupreise liefern erst die Angebote der Bauunternehmen.</p></div>
+<div><h3>Für welche Häuser gelten die Preise?</h3><p>Für Einfamilienhäuser. Bei anderen Vorhaben nenne ich Ihnen den Preis nach einer kurzen Beschreibung.</p></div>
+</div></div></section>
+
+<style>
+.ask{background:var(--yel);color:#000}.ask .cfg{align-items:start}.ask dl{margin:24px 0 0;display:grid;gap:12px}.ask dt{font-size:14px}.ask dd{margin:0;font-weight:700;font-size:18px;overflow-wrap:anywhere}
+form{display:grid;gap:14px}label.f{display:grid;gap:4px;font-weight:500;font-size:15px}.f input,.f textarea,.f select{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--soft);border-radius:8px;background:var(--bg);font-weight:400;font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--fill);border-radius:8px;padding:14px;margin:0;font:14px/1.5 Inter,sans-serif}.acts{display:flex;flex-wrap:wrap;gap:10px}
+footer{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 24px}@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ask" id="anfrage"><div class="wrap cfg">
+<div><h2>Schicken Sie mir Ihre Auswahl</h2><p style="margin-top:14px;font-size:18px">Ich bin Mohamed Elmokadem, Architekt und M.Sc. ClimaDesign (TU München) in Nürnberg. Sie sprechen direkt mit mir.</p>
+<dl><div><dt>E-Mail</dt><dd><a id="em" href="/#kontakt">E-Mail anzeigen</a></dd></div><div><dt>Telefon</dt><dd><a id="te" href="/#kontakt">Telefon anzeigen</a></dd></div><div><dt>WhatsApp</dt><dd><a id="wa2" href="/#kontakt" target="_blank" rel="noopener">Nachricht schreiben</a></dd></div></dl></div>
+<form class="panel" id="form">
+<div class="two"><label class="f">Name<input id="name" autocomplete="name"></label><label class="f">Ort des Grundstücks<input id="ort"></label></div>
+<label class="f">Vorhaben<select id="art"><option>Neubau Einfamilienhaus</option><option>Umbau oder Sanierung</option><option>Anbau oder Aufstockung</option><option>Etwas anderes</option></select></label>
+<label class="f">Was soll ich wissen?<textarea id="msg" rows="3"></textarea></label>
+<div><p style="font-weight:500;font-size:15px;margin-bottom:4px">Ihre Anfrage</p><pre id="txt"></pre></div>
+<div class="acts"><a class="btn" id="wa" href="/#kontakt" target="_blank" rel="noopener">Per WhatsApp senden</a><a class="btn o" id="mail" href="/#kontakt">In E-Mail öffnen</a><button class="btn o" id="copy" type="button">Text kopieren</button></div>
+<p class="soft" id="stat" role="status" style="font-size:14px">Die Seite verschickt nichts selbst. WhatsApp oder Ihr Mailprogramm öffnet sich mit dem fertigen Text, und Sie tippen dort auf Senden. Bei WhatsApp gelten dessen Datenschutzbestimmungen.</p>
+</form></div></section>
+<div class="band" style="padding-block:28px"><footer class="wrap"><span>BIT-Atelier, Mohamed Elmokadem, Nürnberg</span><span>Bayerische Architektenkammer, Nr. 192.197</span><a href="/#impressum">Impressum und Datenschutz</a><span>Alle Preise inkl. 19 % USt, wenn nicht anders angegeben.</span></footer></div>
+
+<script>
+{
+const $=i=>document.getElementById(i), VAT=1.19, RATE=95; // net EUR and EUR/h
+// Contact data reversed, never in plain text in the source (same as index.html)
+const rev=s=>s.split('').reverse().join(''), MAIL=rev('em')+'@'+rev('ed.reileta-tib'), TEL=rev('98945547'), WA='https://wa.me/49176'+TEL;
+$('em').href='mailto:'+MAIL;$('em').textContent=MAIL;$('te').href='tel:+49176'+TEL;$('te').textContent='0176 '+TEL;$('wa2').href=WA;
+const eur=v=>v.toLocaleString('de-DE',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2})+' €';
+const g=net=>Math.round(net*VAT*100)/100;
+// Module prices (net EUR) from the concept of 16 Dec 2026; null = individual quote
+const M=[['M1','Vorentwurf','Bestand, Bebauungsplan, Raumprogramm, 1 Vorentwurf',2500],['M2','Entwurf und Kosten','Entwurf 1:100, Kostenschätzung nach DIN 276',3800],['M3','Sparmodul','Sparpakete rechnen, eines davon einplanen',1200],['M8','Bilder und Exposé','3D-Bilder und Exposé zu einem Planstand',800],['M5','Bauantrag','Eingabeplanung, Berechnungen, Lageplan',null],['M6','Anfrage an Bauunternehmen','Leistungsbeschreibung, Angebotsformular, Anlagen',2000],['M7','Angebote prüfen','Preisspiegel für bis zu 3 Angebote, Empfehlung',950]];
+const P=[['Erste Idee',['M1']],['Entwurf',['M1','M2']],['Entwurf und Sparen',['M1','M2','M3']],['Bis zur Baufirma',['M1','M2','M3','M6','M7']]];
+// HOAI § 35 fee table, zone III, basic rate (net EUR) by chargeable costs; phases 1-3 = 2+7+15 % (§ 34)
+const H={200000:27863,300000:39981,500000:62900,750000:89927,1000000:115675};
+// Reference projects: {t:'title',o:'place, year',x:'what was done',b:'img/file.jpg',alt:'what the picture shows'}
+const REF=[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+$('ref').innerHTML=REF.map(p=>`<figure><img src="${esc(p.b)}" alt="${esc(p.alt)}" loading="lazy"><figcaption><h3>${esc(p.t)}</h3><p>${esc(p.o)}</p><p>${esc(p.x)}</p></figcaption></figure>`).join('');
+$('projekte').hidden=$('nref').hidden=!REF.length;
+let S={sel:['M1','M2'],h:0,k:500000};
+const net=a=>M.reduce((s,m)=>s+(a.includes(m[0])&&m[3]||0),0);
+$('pre').innerHTML=P.map((p,i)=>`<button data-p="${i}"><b>${p[0]}</b><span class="n">${eur(g(net(p[1])))}</span></button>`).join('');
+$('mods').innerHTML=M.map(m=>`<label class="mod"><input type="checkbox" id="c${m[0]}" value="${m[0]}"><span>${m[1]}<small>${m[2]}</small></span><span class="n">${m[3]?eur(g(m[3])):'auf Anfrage'}</span></label>`).join('');
+$('seg').innerHTML=Object.keys(H).map(k=>`<button class="n" data-k="${k}">${eur(+k)}</button>`).join('');
+const text=()=>{const L=M.filter(m=>S.sel.includes(m[0])),t=net(S.sel)+S.h*RATE;
+ return ['Guten Tag Herr Elmokadem,','','ich interessiere mich unverbindlich für:',...L.map(m=>`- ${m[1]}: ${m[3]?eur(g(m[3])):'bitte Angebot'}`),...(S.h?[`- Termine und Beratung, ${S.h} h: ${eur(g(S.h*RATE))}`]:[]),...(L.length||S.h?[]:['- noch offen, bitte beraten Sie mich']),...(t?['',`Summe laut Paketrechner: ${eur(g(t))} inkl. USt`]:[]),'',`Vorhaben: ${$('art').value}`,...($('ort').value?[`Ort: ${$('ort').value}`]:[]),...($('msg').value?['',$('msg').value]:[]),'','Viele Grüße',$('name').value].join('\n').trim()};
+const save=()=>{try{localStorage.setItem('bit-pakete',JSON.stringify(S))}catch{}}; // selection only, no personal data
+const mailText=()=>{const t=text();$('txt').textContent=t;$('wa').href=WA+'?text='+encodeURIComponent(t);$('mail').href='mailto:'+MAIL+'?subject='+encodeURIComponent('Unverbindliche Anfrage Planungspaket')+'&body='+encodeURIComponent(t.replace(/\n/g,'\r\n'))};
+const draw=()=>{const t=net(S.sel)+S.h*RATE,open=S.sel.includes('M5');
+ M.forEach(m=>$('c'+m[0]).checked=S.sel.includes(m[0]));
+ document.querySelectorAll('#haus .p').forEach(e=>e.classList.toggle('on',S.sel.includes(e.dataset.m)));
+ document.querySelectorAll('[data-p]').forEach(b=>{const a=P[b.dataset.p][1];b.setAttribute('aria-pressed',a.length===S.sel.length&&a.every(x=>S.sel.includes(x)))});
+ $('hrs').textContent=S.h+' h';$('tot').textContent=t?eur(g(t)):open?'Auf Anfrage':'Noch nichts gewählt';$('net').textContent=t?`inkl. USt, netto ${eur(t)}`+(open?' · Bauantrag kommt dazu':''):open?'Für den Bauantrag erhalten Sie ein eigenes Angebot':'Wählen Sie ein Paket oder einzelne Module';
+ const hv=g(H[S.k]*.24),bv=g(net(['M1','M2'])),mx=g(H[1000000]*.24);
+ document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===S.k));
+ $('hv').textContent=eur(Math.round(hv));$('bv').textContent=eur(bv);$('hb').style.width=hv/mx*100+'%';$('bb').style.width=bv/mx*100+'%';
+ $('diff').textContent=`${eur(Math.round(hv-bv))} weniger als der HOAI-Basissatz`;mailText()};
+const up=()=>{draw();save()};
+$('pre').onclick=e=>{const b=e.target.closest('[data-p]');if(b){S.sel=[...P[b.dataset.p][1]];up()}};
+$('mods').onchange=e=>{const v=e.target.value;S.sel=e.target.checked?[...S.sel,v]:S.sel.filter(x=>x!==v);up()};
+$('plus').onclick=()=>{S.h=Math.min(40,S.h+1);up()};$('minus').onclick=()=>{S.h=Math.max(0,S.h-1);up()};
+$('seg').onclick=e=>{const b=e.target.closest('[data-k]');if(b){S.k=+b.dataset.k;up()}};
+$('form').addEventListener('input',()=>{mailText();save()});$('form').addEventListener('submit',e=>e.preventDefault());
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('stat').textContent='Kopiert. Bitte an '+MAIL+' senden.'}catch{getSelection().selectAllChildren($('txt'));$('stat').textContent='Der Text ist markiert. Bitte von Hand kopieren.'}};
+const start=()=>{let o=null;try{o=JSON.parse(localStorage.getItem('bit-pakete'))}catch{}
+ if(o&&Array.isArray(o.sel)){S={sel:o.sel.filter(x=>M.some(m=>m[0]===x)),h:Math.min(40,Math.max(0,o.h|0)),k:H[o.k]?+o.k:500000}}draw()};
+start();
+}
+</script>
+</body>
+</html>

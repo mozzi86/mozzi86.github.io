@@ -760,8 +760,12 @@
     'مشروعك البنائي، <em>بتخطيط آمن</em>.',
   'Ich begleite Neubau, Umbau und Sanierung von der ersten Idee bis zur Übergabe — als eingetragener Architekt und mit einem Master in klimaoptimiertem Bauen der TU München. Gestaltung, Genehmigung und Energiebilanz denke ich von Anfang an zusammen, damit Ihr Haus gut aussieht, sich gut anfühlt und wenig verbraucht.':
     'أرافق البناء الجديد والتحويل والترميم من الفكرة الأولى حتى التسليم، بصفتي معمارياً مسجّلاً وحاصلاً على ماجستير في البناء المتوافق مع المناخ من جامعة ميونخ التقنية. أفكر في التصميم والترخيص وميزان الطاقة معاً منذ البداية، ليبدو بيتك جميلاً ويكون مريحاً وقليل الاستهلاك.',
-  'Abgerechnet wird transparent nach der Honorarordnung (HOAI). Den Überschlag rechnen Sie weiter unten selbst — ohne Anmeldung.':
-    'تُحتسب الأتعاب بشفافية وفق لائحة الأتعاب الألمانية (HOAI). يمكنك حساب التقدير بنفسك في الأسفل، دون تسجيل.',
+  'Abgerechnet wird transparent nach der Honorarordnung (HOAI) oder, beim Einfamilienhaus, zum Festpreis je Planungspaket. Beides rechnen Sie selbst — ohne Anmeldung.':
+    'تُحتسب الأتعاب بشفافية وفق نظام الأتعاب الألماني (HOAI)، أو بسعر ثابت لكل حزمة تخطيط في حالة البيت العائلي. ويمكنكم حساب الاثنين بأنفسكم دون تسجيل.',
+  'Planungspakete zum Festpreis':
+    'حزم تخطيط بسعر ثابت (بالألمانية)',
+  '<a href="/planungspakete/" hreflang="de">Einfamilienhaus: Planungspakete zum Festpreis wählen →</a>':
+    '<a href="/planungspakete/" hreflang="de">البيت العائلي: اختيار حزم التخطيط بسعر ثابت (بالألمانية) ←</a>',
   'Erstgespräch zum Bauvorhaben vereinbaren':
     'حدّد موعداً لأول لقاء حول مشروعك',
   '<b>LPH 1–9</b><span>alle Leistungsphasen der HOAI — Entwurf, Genehmigung, Ausführung, Bauüberwachung</span>':
