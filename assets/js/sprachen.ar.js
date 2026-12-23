@@ -802,10 +802,10 @@
     'المرحلة 2: تصميم أولي مع بدائل وتقدير تكاليف وفق DIN 276',
   'LPH 3: Entwurf mit Kostenberechnung nach DIN 276':
     'المرحلة 3: التصميم مع حساب التكاليف وفق DIN 276',
-  '<b>Stufe 1 · ab 3.800 €</b><span>Gebäudeklasse 1 bis 3, reine Wohnnutzung</span>':
-    '<b>المستوى 1 · ابتداءً من 3.800 €</b><span>فئة المبنى من 1 إلى 3، سكني فقط</span>',
-  '<b>Stufe 2 · ab 7.600 €</b><span>Gebäudeklasse 4 oder 5, oder Wohnen mit Gewerbe: mehr Brandschutz, Rettungswege und Stellplätze zu prüfen</span>':
-    '<b>المستوى 2 · ابتداءً من 7.600 €</b><span>فئة المبنى 4 أو 5، أو سكن مع استخدام تجاري: فحص أوسع للحماية من الحريق ومسارات النجاة ومواقف السيارات</span>',
+  '<b>Stufe 1 · ab 5.700 €</b><span>Gebäudeklasse 1 bis 3, reine Wohnnutzung</span>':
+    '<b>المستوى 1 · ابتداءً من 5.700 €</b><span>فئة المبنى من 1 إلى 3، سكني فقط</span>',
+  '<b>Stufe 2 · ab 11.400 €</b><span>Gebäudeklasse 4 oder 5, oder Wohnen mit Gewerbe: mehr Brandschutz, Rettungswege und Stellplätze zu prüfen</span>':
+    '<b>المستوى 2 · ابتداءً من 11.400 €</b><span>فئة المبنى 4 أو 5، أو سكن مع استخدام تجاري: فحص أوسع للحماية من الحريق ومسارات النجاة ومواقف السيارات</span>',
   '<b>Stufe 3 · individuell</b><span>Gewerbe mit mehr als 1.000 m² auf einem Geschoss oder Sonderbau: eigener Umfang, eigenes Angebot</span>':
     '<b>المستوى 3 · عرض خاص</b><span>استخدام تجاري بأكثر من 1000 م² في طابق واحد أو مبنى خاص (Sonderbau): نطاق وعرض خاصان</span>',
   'Preise für die Machbarkeitsstudie, netto zzgl. gesetzlicher Umsatzsteuer. Die Stufen beschreiben meinen Aufwand. Ob baurechtlich ein Sonderbau vorliegt, prüfe ich in der Machbarkeitsstudie.':
