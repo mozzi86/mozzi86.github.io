@@ -802,14 +802,14 @@
     'المرحلة 2: تصميم أولي مع بدائل وتقدير تكاليف وفق DIN 276',
   'LPH 3: Entwurf mit Kostenberechnung nach DIN 276':
     'المرحلة 3: التصميم مع حساب التكاليف وفق DIN 276',
-  '<b>Stufe 1</b><span>Gebäudeklasse 1 bis 3, reine Wohnnutzung</span>':
-    '<b>المستوى 1</b><span>فئة المبنى من 1 إلى 3، سكني فقط</span>',
-  '<b>Stufe 2</b><span>Gebäudeklasse 4 oder 5, oder Wohnen mit Gewerbe: mehr Brandschutz, Rettungswege und Stellplätze zu prüfen</span>':
-    '<b>المستوى 2</b><span>فئة المبنى 4 أو 5، أو سكن مع استخدام تجاري: فحص أوسع للحماية من الحريق ومسارات النجاة ومواقف السيارات</span>',
-  '<b>Stufe 3</b><span>Gewerbe mit mehr als 1.000 m² auf einem Geschoss oder Sonderbau: eigener Umfang, eigenes Angebot</span>':
-    '<b>المستوى 3</b><span>استخدام تجاري بأكثر من 1000 م² في طابق واحد أو مبنى خاص (Sonderbau): نطاق وعرض خاصان</span>',
-  'Die Stufen beschreiben meinen Aufwand. Ob baurechtlich ein Sonderbau vorliegt, prüfe ich in der Machbarkeitsstudie.':
-    'تصف المستويات حجم العمل لدي. أما كون المشروع مبنى خاصاً (Sonderbau) من الناحية القانونية فيُفحص ضمن دراسة الجدوى.',
+  '<b>Stufe 1 · ab 3.800 €</b><span>Gebäudeklasse 1 bis 3, reine Wohnnutzung</span>':
+    '<b>المستوى 1 · ابتداءً من 3.800 €</b><span>فئة المبنى من 1 إلى 3، سكني فقط</span>',
+  '<b>Stufe 2 · ab 7.600 €</b><span>Gebäudeklasse 4 oder 5, oder Wohnen mit Gewerbe: mehr Brandschutz, Rettungswege und Stellplätze zu prüfen</span>':
+    '<b>المستوى 2 · ابتداءً من 7.600 €</b><span>فئة المبنى 4 أو 5، أو سكن مع استخدام تجاري: فحص أوسع للحماية من الحريق ومسارات النجاة ومواقف السيارات</span>',
+  '<b>Stufe 3 · individuell</b><span>Gewerbe mit mehr als 1.000 m² auf einem Geschoss oder Sonderbau: eigener Umfang, eigenes Angebot</span>':
+    '<b>المستوى 3 · عرض خاص</b><span>استخدام تجاري بأكثر من 1000 م² في طابق واحد أو مبنى خاص (Sonderbau): نطاق وعرض خاصان</span>',
+  'Preise für die Machbarkeitsstudie, netto zzgl. gesetzlicher Umsatzsteuer. Die Stufen beschreiben meinen Aufwand. Ob baurechtlich ein Sonderbau vorliegt, prüfe ich in der Machbarkeitsstudie.':
+    'أسعار دراسة الجدوى صافية دون ضريبة القيمة المضافة. تصف المستويات حجم العمل لدي. أما كون المشروع مبنى خاصاً (Sonderbau) من الناحية القانونية فيُفحص ضمن دراسة الجدوى.',
   'Honorar für LPH 1–3 nach Projektgröße, Gebäudeklasse und Aufwand':
     'أتعاب المراحل 1–3 بحسب حجم المشروع وفئة المبنى والجهد',
   'Kosten und Termine sichern, <em>bevor gebaut wird</em>.':

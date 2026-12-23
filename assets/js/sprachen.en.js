@@ -799,14 +799,14 @@
     'Stage 2: preliminary design with options and a cost estimate to DIN 276',
   'LPH 3: Entwurf mit Kostenberechnung nach DIN 276':
     'Stage 3: design development with a cost calculation to DIN 276',
-  '<b>Stufe 1</b><span>Gebäudeklasse 1 bis 3, reine Wohnnutzung</span>':
-    '<b>Level 1</b><span>building class 1 to 3, residential only</span>',
-  '<b>Stufe 2</b><span>Gebäudeklasse 4 oder 5, oder Wohnen mit Gewerbe: mehr Brandschutz, Rettungswege und Stellplätze zu prüfen</span>':
-    '<b>Level 2</b><span>building class 4 or 5, or housing with commercial use: more fire safety, escape routes and parking to check</span>',
-  '<b>Stufe 3</b><span>Gewerbe mit mehr als 1.000 m² auf einem Geschoss oder Sonderbau: eigener Umfang, eigenes Angebot</span>':
-    '<b>Level 3</b><span>commercial use of more than 1,000 m² on one storey, or a special building (Sonderbau): individual scope and offer</span>',
-  'Die Stufen beschreiben meinen Aufwand. Ob baurechtlich ein Sonderbau vorliegt, prüfe ich in der Machbarkeitsstudie.':
-    'The levels describe my workload. Whether a project is legally a special building (Sonderbau) is checked in the feasibility study.',
+  '<b>Stufe 1 · ab 3.800 €</b><span>Gebäudeklasse 1 bis 3, reine Wohnnutzung</span>':
+    '<b>Level 1 · from €3,800</b><span>building class 1 to 3, residential only</span>',
+  '<b>Stufe 2 · ab 7.600 €</b><span>Gebäudeklasse 4 oder 5, oder Wohnen mit Gewerbe: mehr Brandschutz, Rettungswege und Stellplätze zu prüfen</span>':
+    '<b>Level 2 · from €7,600</b><span>building class 4 or 5, or housing with commercial use: more fire safety, escape routes and parking to check</span>',
+  '<b>Stufe 3 · individuell</b><span>Gewerbe mit mehr als 1.000 m² auf einem Geschoss oder Sonderbau: eigener Umfang, eigenes Angebot</span>':
+    '<b>Level 3 · individual</b><span>commercial use of more than 1,000 m² on one storey, or a special building (Sonderbau): individual scope and offer</span>',
+  'Preise für die Machbarkeitsstudie, netto zzgl. gesetzlicher Umsatzsteuer. Die Stufen beschreiben meinen Aufwand. Ob baurechtlich ein Sonderbau vorliegt, prüfe ich in der Machbarkeitsstudie.':
+    'Prices for the feasibility study, net plus statutory VAT. The levels describe my workload. Whether a project is legally a special building (Sonderbau) is checked in the feasibility study.',
   'Honorar für LPH 1–3 nach Projektgröße, Gebäudeklasse und Aufwand':
     'Fee for stages 1–3 by project size, building class and effort',
   'Kosten und Termine sichern, <em>bevor gebaut wird</em>.':
