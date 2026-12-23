@@ -75,6 +75,8 @@ html[data-ansicht="planer"] [data-persona]:not([data-persona~="planer"]){display
    width — otherwise the empty cell shows the grid's line colour as a grey block. */
 html[data-ansicht="bauherren"] .gitter--2:has(> [data-persona]:not([data-persona~="bauherren"])) > [data-persona~="bauherren"]{grid-column:1/-1}
 html[data-ansicht="entwickler"] .gitter--2:has(> [data-persona]:not([data-persona~="entwickler"])) > [data-persona~="entwickler"]{grid-column:1/-1}
+#karte-entwickler{grid-column:1/-1}
+html[data-ansicht="entwickler"] #karte-entwickler{order:-1}
 html[data-ansicht="planer"] .gitter--2:has(> [data-persona]:not([data-persona~="planer"])) > [data-persona~="planer"]{grid-column:1/-1}
 @keyframes perspektiveEin{from{opacity:0}to{opacity:1}}
 html.perspektive-wechsel main>:not(#perspektive),html.perspektive-wechsel .perspektive__panel:not([hidden]){animation:perspektiveEin .15s ease-out}
@@ -814,7 +816,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
     <div class="mitte">
       <div class="kopfzeile">
         <p class="auge">Services</p>
-        <h2>Two routes, <em>one standard</em>.</h2>
+        <h2>Three routes, <em>one standard</em>.</h2>
         <p class="unter">Whether you are building or want to secure a major project digitally — both follow the same principle: considered, data-driven design without friction.</p>
       </div>
       <div class="gitter gitter--2">
@@ -831,7 +833,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
           </ul>
           <div class="karte__fuss"><a class="btn btn--geist btn--klein" href="#pakete">See the service packages</a></div>
         </article>
-        <article class="karte" data-persona="bauherren entwickler">
+        <article class="karte" data-persona="bauherren">
           <p class="karte__nr">For clients</p>
           <h3>Design &amp; architecture</h3>
           <p>End-to-end design of residential and refurbishment projects across all work stages — with an eye for the detail and for the energy balance.</p>
@@ -843,6 +845,20 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
             <li>Accessible &amp; wheelchair-friendly design (DIN 18040)</li>
           </ul>
           <div class="karte__fuss"><a class="btn btn--klein" href="#kontakt" data-herkunft="Planung">Start a project</a></div>
+        </article>
+        <!-- Developers: early stages only; full width, first card in their view. -->
+        <article class="karte" id="karte-entwickler" data-persona="entwickler">
+          <p class="karte__nr">For developers &amp; builders</p>
+          <h3>Feasibility &amp; stages 1–3</h3>
+          <p>What can be built on the site, and does it pay? First the feasibility study, then design up to design development.</p>
+          <ul class="liste">
+            <li>Feasibility study: building law, massing, areas and rough cost frame</li>
+            <li>Stage 1: clarify the basics and the brief</li>
+            <li>Stage 2: preliminary design with options and a cost estimate to DIN 276</li>
+            <li>Stage 3: design development with a cost calculation to DIN 276</li>
+            <li>Fee for stages 1–3 by project size and effort</li>
+          </ul>
+          <div class="karte__fuss"><a class="btn btn--klein" href="#kontakt" data-herkunft="Projektentwickler" data-art="Planung (LPH 1–9)">Request a feasibility study</a></div>
         </article>
       </div>
       <!-- 69-10: landing page of this topic; dropped on the topic page itself. -->

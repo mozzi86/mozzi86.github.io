@@ -771,6 +771,36 @@
     '<b>M.Sc. ClimaDesign</b><span>TU Munich — energy, daylight and comfort</span>',
   '<b>Nr. 192.197</b><span>Bayerische Architektenkammer</span>':
     '<b>No. 192.197</b><span>Bavarian Chamber of Architects</span>',
+  'Für Projektentwickler und Bauträger zählt, was sich auf einem Grundstück realisieren lässt. Ich übernehme die frühen Leistungsphasen: Grundlagenermittlung, Vorplanung und Entwurf (LPH 1–3), mit einer Kostenstruktur nach DIN 276. Den Einstieg macht eine Machbarkeitsstudie.':
+    'For developers and builders, what counts is what can be built on a site. I take on the early work stages: basic evaluation, preliminary design and design development (stages 1–3), with a cost structure under DIN 276. A feasibility study is the starting point.',
+  'Die Machbarkeitsstudie hat einen Festpreis nach Projektgröße, weil größere Projekte mehr Zeit brauchen. Sie erhalten ihn schriftlich, bevor ich anfange. BIM-Koordination gibt es auf Wunsch dazu.':
+    'The feasibility study has a fixed price by project size, because larger projects take more time. You receive it in writing before I start. BIM coordination can be added on request.',
+  'Machbarkeitsstudie anfragen':
+    'Request a feasibility study',
+  '<b>LPH 1–3</b><span>Grundlagen, Vorplanung und Entwurf aus einer Hand</span>':
+    '<b>Stages 1–3</b><span>brief, preliminary design and design development from one source</span>',
+  '<b>Festpreis nach Größe</b><span>Machbarkeitsstudie, Preis steht vor dem Start fest</span>':
+    '<b>Fixed price by size</b><span>feasibility study, price agreed before the start</span>',
+  '<b>DIN 276</b><span>Kosten früh im Projekt geschätzt und berechnet</span>':
+    '<b>DIN 276</b><span>costs estimated and calculated early in the project</span>',
+  'Drei Wege, <em>ein Anspruch</em>.':
+    'Three routes, <em>one standard</em>.',
+  'Für Projektentwickler &amp; Bauträger':
+    'For developers &amp; builders',
+  'Machbarkeit &amp; LPH 1–3':
+    'Feasibility &amp; stages 1–3',
+  'Was lässt sich auf dem Grundstück bauen, und rechnet es sich? Erst die Machbarkeitsstudie, dann Planung bis zum Entwurf.':
+    'What can be built on the site, and does it pay? First the feasibility study, then design up to design development.',
+  'Machbarkeitsstudie: Baurecht, Baukörper, Flächen und grober Kostenrahmen':
+    'Feasibility study: building law, massing, areas and rough cost frame',
+  'LPH 1: Grundlagen und Aufgabenstellung klären':
+    'Stage 1: clarify the basics and the brief',
+  'LPH 2: Vorplanung mit Varianten und Kostenschätzung nach DIN 276':
+    'Stage 2: preliminary design with options and a cost estimate to DIN 276',
+  'LPH 3: Entwurf mit Kostenberechnung nach DIN 276':
+    'Stage 3: design development with a cost calculation to DIN 276',
+  'Honorar für LPH 1–3 nach Projektgröße und Aufwand':
+    'Fee for stages 1–3 by project size and effort',
   'Kosten und Termine sichern, <em>bevor gebaut wird</em>.':
     'Secure cost and schedule <em>before construction starts</em>.',
   'Für Projektentwickler und Bauträger zählt, was sich realisieren lässt. Ich prüfe die Machbarkeit, plane die Ausführung (LPH 5) und führe das BIM-Management über alle Fachplaner — mit einer Kostenstruktur nach DIN 276 und Modellen, die vor Baubeginn auf Kollisionen geprüft sind.':

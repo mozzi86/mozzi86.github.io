@@ -774,6 +774,36 @@
     '<b>ماجستير ClimaDesign</b><span>جامعة ميونخ التقنية — الطاقة والضوء والراحة</span>',
   '<b>Nr. 192.197</b><span>Bayerische Architektenkammer</span>':
     '<b>رقم 192.197</b><span>غرفة المهندسين المعماريين في بافاريا</span>',
+  'Für Projektentwickler und Bauträger zählt, was sich auf einem Grundstück realisieren lässt. Ich übernehme die frühen Leistungsphasen: Grundlagenermittlung, Vorplanung und Entwurf (LPH 1–3), mit einer Kostenstruktur nach DIN 276. Den Einstieg macht eine Machbarkeitsstudie.':
+    'لمطوّري المشاريع وشركات البناء، المهم هو ما يمكن بناؤه على الأرض. أتولى المراحل المبكرة: دراسة الأسس والتصميم الأولي والتصميم (المراحل 1–3)، بهيكل تكاليف وفق DIN 276. وتبدأ الخدمة بدراسة جدوى.',
+  'Die Machbarkeitsstudie hat einen Festpreis nach Projektgröße, weil größere Projekte mehr Zeit brauchen. Sie erhalten ihn schriftlich, bevor ich anfange. BIM-Koordination gibt es auf Wunsch dazu.':
+    'لدراسة الجدوى سعر ثابت بحسب حجم المشروع، لأن المشاريع الأكبر تحتاج وقتاً أطول. تحصلون عليه كتابياً قبل أن أبدأ. ويمكن إضافة تنسيق BIM عند الطلب.',
+  'Machbarkeitsstudie anfragen':
+    'اطلب دراسة جدوى',
+  '<b>LPH 1–3</b><span>Grundlagen, Vorplanung und Entwurf aus einer Hand</span>':
+    '<b>المراحل 1–3</b><span>الأسس والتصميم الأولي والتصميم من جهة واحدة</span>',
+  '<b>Festpreis nach Größe</b><span>Machbarkeitsstudie, Preis steht vor dem Start fest</span>':
+    '<b>سعر ثابت بحسب الحجم</b><span>دراسة جدوى يُحدَّد سعرها قبل البدء</span>',
+  '<b>DIN 276</b><span>Kosten früh im Projekt geschätzt und berechnet</span>':
+    '<b>DIN 276</b><span>تقدير التكاليف وحسابها في وقت مبكر من المشروع</span>',
+  'Drei Wege, <em>ein Anspruch</em>.':
+    'ثلاثة مسارات، <em>ومعيارٌ واحد</em>.',
+  'Für Projektentwickler &amp; Bauträger':
+    'لمطوّري المشاريع وشركات البناء',
+  'Machbarkeit &amp; LPH 1–3':
+    'الجدوى والمراحل 1–3',
+  'Was lässt sich auf dem Grundstück bauen, und rechnet es sich? Erst die Machbarkeitsstudie, dann Planung bis zum Entwurf.':
+    'ما الذي يمكن بناؤه على الأرض، وهل هو مجدٍ؟ أولاً دراسة الجدوى، ثم التخطيط حتى مرحلة التصميم.',
+  'Machbarkeitsstudie: Baurecht, Baukörper, Flächen und grober Kostenrahmen':
+    'دراسة الجدوى: قانون البناء والكتلة والمساحات وإطار تكاليف تقريبي',
+  'LPH 1: Grundlagen und Aufgabenstellung klären':
+    'المرحلة 1: توضيح الأسس والمتطلبات',
+  'LPH 2: Vorplanung mit Varianten und Kostenschätzung nach DIN 276':
+    'المرحلة 2: تصميم أولي مع بدائل وتقدير تكاليف وفق DIN 276',
+  'LPH 3: Entwurf mit Kostenberechnung nach DIN 276':
+    'المرحلة 3: التصميم مع حساب التكاليف وفق DIN 276',
+  'Honorar für LPH 1–3 nach Projektgröße und Aufwand':
+    'أتعاب المراحل 1–3 بحسب حجم المشروع والجهد',
   'Kosten und Termine sichern, <em>bevor gebaut wird</em>.':
     'ضمان التكلفة والمواعيد <em>قبل بدء البناء</em>.',
   'Für Projektentwickler und Bauträger zählt, was sich realisieren lässt. Ich prüfe die Machbarkeit, plane die Ausführung (LPH 5) und führe das BIM-Management über alle Fachplaner — mit einer Kostenstruktur nach DIN 276 und Modellen, die vor Baubeginn auf Kollisionen geprüft sind.':

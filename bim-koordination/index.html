@@ -76,6 +76,8 @@ html[data-ansicht="planer"] [data-persona]:not([data-persona~="planer"]){display
    width — otherwise the empty cell shows the grid's line colour as a grey block. */
 html[data-ansicht="bauherren"] .gitter--2:has(> [data-persona]:not([data-persona~="bauherren"])) > [data-persona~="bauherren"]{grid-column:1/-1}
 html[data-ansicht="entwickler"] .gitter--2:has(> [data-persona]:not([data-persona~="entwickler"])) > [data-persona~="entwickler"]{grid-column:1/-1}
+#karte-entwickler{grid-column:1/-1}
+html[data-ansicht="entwickler"] #karte-entwickler{order:-1}
 html[data-ansicht="planer"] .gitter--2:has(> [data-persona]:not([data-persona~="planer"])) > [data-persona~="planer"]{grid-column:1/-1}
 @keyframes perspektiveEin{from{opacity:0}to{opacity:1}}
 html.perspektive-wechsel main>:not(#perspektive),html.perspektive-wechsel .perspektive__panel:not([hidden]){animation:perspektiveEin .15s ease-out}
@@ -816,7 +818,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
     <div class="mitte">
       <div class="kopfzeile">
         <p class="auge">Leistungen</p>
-        <h2>Zwei Wege, <em>ein Anspruch</em>.</h2>
+        <h2>Drei Wege, <em>ein Anspruch</em>.</h2>
         <p class="unter">Ob Sie bauen oder Ihr Großprojekt digital absichern möchten — beides
           folgt demselben Prinzip: durchdachte, datengestützte Planung ohne Reibungsverluste.</p>
       </div>
@@ -836,7 +838,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
           </ul>
           <div class="karte__fuss"><a class="btn btn--geist btn--klein" href="#pakete">Zu den Leistungspaketen</a></div>
         </article>
-        <article class="karte" data-persona="bauherren entwickler">
+        <article class="karte" data-persona="bauherren">
           <p class="karte__nr">Für Bauherren</p>
           <h3>Planung &amp; Architektur</h3>
           <p>Ganzheitliche Planung von Wohn- und Sanierungsprojekten über alle Leistungsphasen —
@@ -849,6 +851,20 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
             <li>Barrierefreies &amp; rollstuhlgerechtes Planen (DIN 18040)</li>
           </ul>
           <div class="karte__fuss"><a class="btn btn--klein" href="#kontakt" data-herkunft="Planung">Projekt anfragen</a></div>
+        </article>
+        <!-- Developers: early stages only; full width, first card in their view. -->
+        <article class="karte" id="karte-entwickler" data-persona="entwickler">
+          <p class="karte__nr">Für Projektentwickler &amp; Bauträger</p>
+          <h3>Machbarkeit &amp; LPH 1–3</h3>
+          <p>Was lässt sich auf dem Grundstück bauen, und rechnet es sich? Erst die Machbarkeitsstudie, dann Planung bis zum Entwurf.</p>
+          <ul class="liste">
+            <li>Machbarkeitsstudie: Baurecht, Baukörper, Flächen und grober Kostenrahmen</li>
+            <li>LPH 1: Grundlagen und Aufgabenstellung klären</li>
+            <li>LPH 2: Vorplanung mit Varianten und Kostenschätzung nach DIN 276</li>
+            <li>LPH 3: Entwurf mit Kostenberechnung nach DIN 276</li>
+            <li>Honorar für LPH 1–3 nach Projektgröße und Aufwand</li>
+          </ul>
+          <div class="karte__fuss"><a class="btn btn--klein" href="#kontakt" data-herkunft="Projektentwickler" data-art="Planung (LPH 1–9)">Machbarkeitsstudie anfragen</a></div>
         </article>
       </div>
       <!-- 69-10: landing page of this topic; dropped on the topic page itself. -->

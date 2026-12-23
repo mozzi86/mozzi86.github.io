@@ -206,6 +206,8 @@ html[data-ansicht="planer"] [data-persona]:not([data-persona~="planer"]){display
    width — otherwise the empty cell shows the grid's line colour as a grey block. */
 html[data-ansicht="bauherren"] .gitter--2:has(> [data-persona]:not([data-persona~="bauherren"])) > [data-persona~="bauherren"]{grid-column:1/-1}
 html[data-ansicht="entwickler"] .gitter--2:has(> [data-persona]:not([data-persona~="entwickler"])) > [data-persona~="entwickler"]{grid-column:1/-1}
+#karte-entwickler{grid-column:1/-1}
+html[data-ansicht="entwickler"] #karte-entwickler{order:-1}
 html[data-ansicht="planer"] .gitter--2:has(> [data-persona]:not([data-persona~="planer"])) > [data-persona~="planer"]{grid-column:1/-1}
 @keyframes perspektiveEin{from{opacity:0}to{opacity:1}}
 html.perspektive-wechsel main>:not(#perspektive),html.perspektive-wechsel .perspektive__panel:not([hidden]){animation:perspektiveEin .15s ease-out}
@@ -1008,14 +1010,14 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
       <div class="perspektive__panel" role="tabpanel" id="panel-entwickler" aria-labelledby="tab-entwickler" tabindex="0" hidden="">
         <div>
           <h2>ضمان التكلفة والمواعيد <em>قبل بدء البناء</em>.</h2>
-          <p class="perspektive__text">لمطوّري المشاريع وشركات البناء، المهم هو ما يمكن تنفيذه. أفحص الجدوى، وأعدّ مخططات التنفيذ (المرحلة 5)، وأدير BIM عبر جميع المخططين المختصين — بهيكل تكاليف وفق DIN 276 ونماذج مفحوصة من التعارضات قبل بدء البناء.</p>
-          <p class="perspektive__hinweis">التخطيط وفق HOAI وخدمات BIM كباقات واضحة التكلفة — كلاهما معروض جنباً إلى جنب في الأسفل.</p>
-          <div class="perspektive__tun"><a class="btn" href="#kontakt" data-herkunft="Projektentwickler" data-art="BIM-Koordination">اطلب فحص المشروع والجدوى</a></div>
+          <p class="perspektive__text">لمطوّري المشاريع وشركات البناء، المهم هو ما يمكن بناؤه على الأرض. أتولى المراحل المبكرة: دراسة الأسس والتصميم الأولي والتصميم (المراحل 1–3)، بهيكل تكاليف وفق DIN 276. وتبدأ الخدمة بدراسة جدوى.</p>
+          <p class="perspektive__hinweis">لدراسة الجدوى سعر ثابت بحسب حجم المشروع، لأن المشاريع الأكبر تحتاج وقتاً أطول. تحصلون عليه كتابياً قبل أن أبدأ. ويمكن إضافة تنسيق BIM عند الطلب.</p>
+          <div class="perspektive__tun"><a class="btn" href="#kontakt" data-herkunft="Projektentwickler" data-art="Planung (LPH 1–9)">اطلب دراسة جدوى</a></div>
         </div>
         <ul class="perspektive__werte">
-          <li><b>DIN 276</b><span>هيكل التكاليف من الجدوى حتى التنفيذ</span></li>
-          <li><b>قبل البناء</b><span>تعارضات تُكتشف في النموذج، لا تُدفع في الموقع</span></li>
-          <li><b>من 8,500 €</b><span>فحص BIM سريع بسعر ثابت، وتكليف شهري من 4,500 €</span></li>
+          <li><b>المراحل 1–3</b><span>الأسس والتصميم الأولي والتصميم من جهة واحدة</span></li>
+          <li><b>سعر ثابت بحسب الحجم</b><span>دراسة جدوى يُحدَّد سعرها قبل البدء</span></li>
+          <li><b>DIN 276</b><span>تقدير التكاليف وحسابها في وقت مبكر من المشروع</span></li>
         </ul>
       </div>
 
@@ -1269,7 +1271,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
     <div class="mitte">
       <div class="kopfzeile">
         <p class="auge">الخدمات</p>
-        <h2>مسارانِ، <em>ومعيارٌ واحد</em>.</h2>
+        <h2>ثلاثة مسارات، <em>ومعيارٌ واحد</em>.</h2>
         <p class="unter">سواء كنت تبني أو ترغب في تأمين مشروعك الكبير رقمياً — كلا المسارين يتبع المبدأ ذاته: تصميم مدروس مبني على البيانات، بلا هدرٍ في الاحتكاك.</p>
       </div>
       <div class="gitter gitter--2">
@@ -1286,7 +1288,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
           </ul>
           <div class="karte__fuss"><a class="btn btn--geist btn--klein" href="#pakete">إلى حزم الخدمات</a></div>
         </article>
-        <article class="karte" data-persona="bauherren entwickler">
+        <article class="karte" data-persona="bauherren">
           <p class="karte__nr">لأصحاب المشاريع</p>
           <h3>التصميم والعمارة</h3>
           <p>تصميم متكامل لمشاريع الإسكان والترميم عبر جميع مراحل الخدمات — بعينٍ على التفصيل وعلى الموازنة الطاقية.</p>
@@ -1298,6 +1300,20 @@ code{font-family:var(--mono);font-size:.9em;color:var(--ink);overflow-wrap:anywh
             <li>التصميم الخالي من العوائق والملائم للكراسي المتحركة (DIN 18040)</li>
           </ul>
           <div class="karte__fuss"><a class="btn btn--klein" href="#kontakt" data-herkunft="Planung">اطلب استشارة لمشروعك</a></div>
+        </article>
+        <!-- Developers: early stages only; full width, first card in their view. -->
+        <article class="karte" id="karte-entwickler" data-persona="entwickler">
+          <p class="karte__nr">لمطوّري المشاريع وشركات البناء</p>
+          <h3>الجدوى والمراحل 1–3</h3>
+          <p>ما الذي يمكن بناؤه على الأرض، وهل هو مجدٍ؟ أولاً دراسة الجدوى، ثم التخطيط حتى مرحلة التصميم.</p>
+          <ul class="liste">
+            <li>دراسة الجدوى: قانون البناء والكتلة والمساحات وإطار تكاليف تقريبي</li>
+            <li>المرحلة 1: توضيح الأسس والمتطلبات</li>
+            <li>المرحلة 2: تصميم أولي مع بدائل وتقدير تكاليف وفق DIN 276</li>
+            <li>المرحلة 3: التصميم مع حساب التكاليف وفق DIN 276</li>
+            <li>أتعاب المراحل 1–3 بحسب حجم المشروع والجهد</li>
+          </ul>
+          <div class="karte__fuss"><a class="btn btn--klein" href="#kontakt" data-herkunft="Projektentwickler" data-art="Planung (LPH 1–9)">اطلب دراسة جدوى</a></div>
         </article>
       </div>
       <!-- 69-10: landing page of this topic; dropped on the topic page itself. -->
