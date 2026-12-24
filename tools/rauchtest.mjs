@@ -68,6 +68,17 @@ const ok = (bed, was) => { console.log((bed ? '  ✓ ' : '  ✗ ') + was); if (!
 const browser = await chromium.launch(
   process.env.BIT_CHROMIUM ? { executablePath: process.env.BIT_CHROMIUM } : {},
 );
+// Die Seite folgt der Browsersprache (sprachen.js: navigator.language). Playwright meldet ohne
+// Vorgabe en-US, dann schalten die deutschen Seiten auf Englisch und die Titel- und
+// Aussagepruefungen schlagen fehl (24.12.2026: 10 Fehler, mit de-DE keiner). Deshalb gilt fuer
+// jede Seite und jeden Kontext de-DE, solange der Aufruf selbst keine Sprache nennt. Die Seiten
+// unter /en/ und /ar/ behalten ihre Sprache bei jeder Browsersprache.
+{
+  const neueSeite = browser.newPage.bind(browser);
+  const neuerKontext = browser.newContext.bind(browser);
+  browser.newPage = (o = {}) => neueSeite({ locale: 'de-DE', ...o });
+  browser.newContext = (o = {}) => neuerKontext({ locale: 'de-DE', ...o });
+}
 try {
   const seite = await browser.newPage({ viewport: { width: 1400, height: 900 } });
   const skriptfehler = [];
